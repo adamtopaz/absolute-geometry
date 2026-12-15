@@ -94,6 +94,7 @@
 #include "liouville.typ"
 #include "types.typ"
 #include "samples.typ"
+#include "trapezoids.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
