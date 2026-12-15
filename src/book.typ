@@ -103,6 +103,7 @@
 #include "raycuts.typ"
 #include "moments.typ"
 #include "gaussian.typ"
+#include "shift.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"

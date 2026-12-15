@@ -21,7 +21,7 @@ The [price of a common letter](src/perimeter.typ) is half the perimeter of the c
 
 [Realizing labeled ranks](src/relative.typ) gives two increasing families of actual subspaces, a dimension on finite intervals and a description of their duals. [Interpolating two subspaces](src/interior.typ) uses a sort in a modular lattice to bound the integral of the error made by taking an intersection in a quotient. [Cuts along a ray](src/raycuts.typ) recover filtrations from the resulting subspaces. The [moment calculation](src/moments.typ) yields Gaussian pair laws, exponential tilts and commuting projections within each Euclidean family.
 
-The [Gaussian rank formula](src/gaussian.typ) proves uniqueness of matrix ranks in a Euclidean family. A single Gaussian vector shifts the heights on both lists. Ordinary ranks of submatrices selected by these heights determine the answer. On a distributive lattice with modular entropy this calculation removes dependence on the choice of spectral plane and limiting filter.
+The [Gaussian rank formula](src/gaussian.typ) proves uniqueness of matrix ranks in a Euclidean family. A single Gaussian vector shifts the heights on both lists. Ordinary ranks of submatrices selected by these heights determine the answer. On a distributive lattice with modular entropy this calculation removes dependence on the choice of spectral plane and limiting filter. [The geometry of normal shifts](src/shift.typ) identifies the dimension of an overlap with a testing probability and computes relative entropy and Fisher information.
 
 The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
 
