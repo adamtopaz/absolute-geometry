@@ -39,5 +39,6 @@
 #include "determinant.typ"
 #include "elimination.typ"
 #include "interpolation.typ"
+#include "vanishing.typ"
 #include "weil.typ"
 #include "critical.typ"
