@@ -17,6 +17,8 @@ The [price of a common letter](src/perimeter.typ) is half the perimeter of the c
 
 [Weighting the letters](src/types.typ) turns the value of a tensor into a convex function. Its supporting vectors are lists of probability laws. On two legs the function can be calculated by finding the highest scoring nonzero minor in each size. A [sharp conditioning inequality](src/samples.typ) controls the use of lists with prescribed outcome counts, including rounding and products over a common base. For [two flags across a strip](src/trapezoids.typ), the slanted side of a trapezoid accounts for the metric on a chain. Joining strips gives an upper bound for arbitrary flags. The [rank of a matrix with labels](src/tagged.typ) uses a flag and a height for each row and column. Independent products of experiments give Kronecker products of matrices and multiply this rank. [Euclidean families](src/apartments.typ) allow signed levels and include the flags of a probability tree.
 
+[Common coordinates for observations](src/information.typ) gives a test for when the entropy of the largest common reading is a positive semidefinite kernel. The lattice must be distributive and each pair conditionally independent over its common reading. When this holds, the same coordinates represent every matrix rank on the lattice. Two fair bits and their parity illustrate why independence of pairs alone is insufficient.
+
 The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
 
 ## Status and sources
