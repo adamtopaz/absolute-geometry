@@ -52,6 +52,7 @@
 #include "weighted.typ"
 #include "additive.typ"
 #include "coordinates.typ"
+#include "merge.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
