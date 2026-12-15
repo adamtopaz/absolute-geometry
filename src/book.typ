@@ -40,5 +40,6 @@
 #include "elimination.typ"
 #include "interpolation.typ"
 #include "vanishing.typ"
+#include "certificate.typ"
 #include "weil.typ"
 #include "critical.typ"
