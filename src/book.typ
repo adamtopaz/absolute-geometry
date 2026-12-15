@@ -71,6 +71,7 @@
 #include "insertion.typ"
 #include "discrepancy.typ"
 #include "laurent.typ"
+#include "sectionheight.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
