@@ -36,6 +36,7 @@
 #include "purity.typ"
 #include "spectrum.typ"
 #include "dilation.typ"
+#include "indices.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
