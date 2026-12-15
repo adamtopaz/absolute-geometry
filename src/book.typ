@@ -96,6 +96,7 @@
 #include "samples.typ"
 #include "trapezoids.typ"
 #include "tagged.typ"
+#include "apartments.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
