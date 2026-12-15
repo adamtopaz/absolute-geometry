@@ -82,6 +82,7 @@
 #include "nine.typ"
 #include "wires.typ"
 #include "modular.typ"
+#include "moving.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
