@@ -79,6 +79,7 @@
 #include "constraints.typ"
 #include "fourpoints.typ"
 #include "testing.typ"
+#include "nine.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
