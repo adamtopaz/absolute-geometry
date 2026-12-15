@@ -61,6 +61,7 @@
 #include "variational.typ"
 #include "jetmetric.typ"
 #include "systems.typ"
+#include "realjets.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
