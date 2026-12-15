@@ -32,5 +32,6 @@
 #include "integral.typ"
 #include "profiles.typ"
 #include "building.typ"
+#include "purity.typ"
 #include "weil.typ"
 #include "critical.typ"
