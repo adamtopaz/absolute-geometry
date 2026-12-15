@@ -17,6 +17,7 @@
 #include "binary.typ"
 #include "heights.typ"
 #include "differential.typ"
+#include "kodaira.typ"
 #include "experiments.typ"
 #include "paths.typ"
 #include "rank.typ"

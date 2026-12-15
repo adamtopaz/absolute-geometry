@@ -77,7 +77,7 @@
 #let toc()=context {
   set par(justify:false,spacing:0pt,leading:0.37em)
   let cs=chaplist()
-  let sections=query(heading.where(level:2))
+  let sections=query(heading.where(level:2)).filter(h=>h.body!=[Exercises])
   for (i,ch) in cs.enumerate() {
     let pt=marker(ch)
     if pt!=none {
@@ -118,16 +118,20 @@ The geometric constructions in this book are a proposed framework. There is no a
   Theorems and propositions have proofs in the text. A *classical theorem* is invoked from the literature. A #text(fill:warm,weight:"bold")[source theorem] states a mathematical input drawn from the arithmetic archive. Where it is used, we specify the input and distinguish a deduction from it from a proof of the input itself. The chapters on applications depend on such estimates.
 ]
 
-This is a working edition. It develops the foundations first and includes the analytic deduction from a finite estimate as a test of the framework. The comparison with the arithmetic archive is a mathematical reading of its source. No downloaded program was run in preparing this text.
+Two comparisons will guide the applications. For abc, a logarithmic Kodaira–Spencer map measures variation of a four-pointed line. We seek an arithmetic substitute with the same contact orders and degree. For the Riemann hypothesis, the proof for a curve suggests looking for Frobenius correspondences, a trace formula and a positivity statement controlling the terms left after the main degrees have been removed.
+
+This is a working edition. The comparison with the arithmetic archive is a mathematical reading of its source. No downloaded program was run in preparing this text.
 
 #pagebreak()
 #frontchapter[Guide to the text] <reader-guide>
 #v(10pt)
 #intro[The intended reader knows graduate algebra and the basic language of schemes. Familiarity with elementary algebraic number theory, complex analysis and probability is useful. The constructions with sites, entropy and Witt vectors start from definitions.]
 
-#let route(title,body)=block(width:100%,above:10pt,below:9pt)[
+#let route(title,body)=block(width:100%,above:13pt,below:6pt)[
+  #set text(size:10.3pt)
+  #set par(leading:0.48em)
   #text(font:display,size:13pt,weight:"bold",fill:green)[#title]
-  #v(4pt)
+  #v(1pt)
   #body
 ]
 #route([The geometric route])[
@@ -137,10 +141,10 @@ This is a working edition. It develops the foundations first and includes the an
   Read #xr("sec-markov") and the substitution law, then #xr("sec-monoid-ring") and #xr("sec-universal"). The calculation over the integers in #xr("ch-rules") leads to the rigidity problem in #xr("ch-fisher"). The passage from positive to signed choices is justified in #xr("sec-complete-positive").
 ]
 #route([The local and Diophantine route])[
-  Use #xr("ch-different") through #xr("ch-arcs") for the two kinds of places. #xr("ch-finite"), #xr("ch-witt") and #xr("ch-jets") explain the passage from an entropy modulo $p$ to congruences of arbitrary depth. #xr("ch-binary") and #xr("ch-heights") return to the projective line. #xr("ch-differential") proves the geometric abc inequality.
+  Use #xr("ch-different") through #xr("ch-arcs") for the two kinds of places. #xr("ch-finite"), #xr("ch-witt") and #xr("ch-jets") explain the passage from an entropy modulo $p$ to congruences of arbitrary depth. #xr("ch-binary") and #xr("ch-heights") return to the projective line. #xr("ch-differential") proves the geometric abc inequality. #xr("ch-kodaira") constructs the Frobenius obstruction class, its Kodaira–Spencer map and a trace formula for the Legendre family.
 ]
 #route([The linear route])[
-  #xr("ch-experiments") and #xr("ch-paths") turn entropy into distances on chains. #xr("ch-rank") through #xr("ch-independent") construct the subspaces and the field of constants from numerical ranks.
+  #xr("ch-experiments") and #xr("ch-paths") turn entropy into distances on chains. #xr("ch-rank") through #xr("ch-independent") construct the subspaces and the field of constants from numerical ranks. #xr("ch-filtration") through #xr("ch-extensions") develop their metric geometry. Use #xr("ch-volumes") through #xr("ch-purity") for degrees, integral models and the loss under reduction.
 ]
 #route([The analytic route])[
   Compare the proof for curves in #xr("ch-weil") with the Galois intersection calculation of #xr("ch-cycles") and the precise inequality in #xr("finite-zeta"). The remainder of #xr("ch-critical") explains the analytic argument, including the role of possible real zeros.
