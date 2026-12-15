@@ -30,14 +30,14 @@ Keep the notation of #xr("ch-interior"). In particular $A_B (a)=S(a) or B$. We s
 
 == The two half-rays <sec-opposite-rays>
 
-From now on put $B=K(0,0)$, $A(a)=A_B (a)$ and $mu(X)=r(X,B)$ for $X>=B$. Our interval of mass one is
+Fix any bottom $B=⋂_l K(d_l)$. Abbreviate $A(a)=A_B (a)$ and put $mu(X)=r(X,B)$ for $X>=B$. The basic case $B=K(0,0)$ gives an interval of mass one and a simple formula for sizes,
 $ [B,A(0,0)], quad mu(A(xi,c))=exp(c+norm(xi)^2 slash 2). $
 We use the notation $A(xi,c)$ for $A((xi,c))$. In any finite interval above $B$ we can speak of sums, intersections and size modulo $B$, as in #xr("finite-relative").
 
 #defn([Cut in a direction],key:"ray-cut")[
   For a vector $e in E$, threshold $b in RR$ and base label $a=(xi,c)$ define
   $ R_e (b;a)=⋀_(y>=0) A(a+y(e,-b)). $
-  We write $F_e (b)=R_e (b;(0,0))$.
+  When the bottom needs to be specified we write $R_e^B$. For $B=K(0,0)$ put $F_e (b)=R_e (b;(0,0))$.
 ]
 
 The term at $y=0$ gives a finite upper bound for the meet. Intersect every other term with it first. By #xr("lattice-complete") the meet is obtained as a decreasing limit of finite meets. Rational parameters suffice, by continuity of the spaces on the ray. The cuts decrease with $b$ and are left-continuous. Indeed a space lying in all earlier cuts lies in each fixed term at the limiting threshold by continuity in height.
@@ -58,7 +58,7 @@ The term at $y=0$ gives a finite upper bound for the meet. Intersect every other
 ]
 
 #proof[
-  Choose $b'<m<b$ and put $D_+=K(y e,-y m)$ and $D_-=K(-y e,y m)$. Before adding the bottom, use
+  First take $B=K(0,0)$. Choose $b'<m<b$ and put $D_+=K(y e,-y m)$ and $D_-=K(-y e,y m)$. Before adding the bottom, use
   $ U=⋁_i S(a_i+y(e,-b)), quad V=⋁_i S(a'_i+y(-e,b')). $
   The scalar law gives
   $ r(U,D_+)&<=e^(-y(b-m)) sum_i mu(A(a_i)), \
@@ -68,6 +68,8 @@ The term at $y=0$ gives a finite upper bound for the meet. Intersect every other
   The modified spaces have zero intersection modulo $B$. To see this work inside $H=U or V$. Set $X=H and B$ and $Y_±=H and D_±$. By the target identity in #xr("label-split"),
   $ (X or Y_+) and (X or Y_-)=X. $
   Two representatives agreeing modulo $B$ differ by an element of $X$, since they belong to $H$. Therefore their common image is zero. The original cuts lie below $U or B,V or B$ for each $y$. Pass to the limit using contraction of intersections to obtain the assertion.
+
+  By #xr("label-translation") and #xr("bounded-size") the same argument holds for any single target $K(d)$, since translating the starting labels and the bottom together leaves the displacements unchanged. For a meet $B$ of targets each cut above $B$ is contained in the corresponding cut above each $K(d_l)$ by its definition. The preceding conclusion puts the intersection of the two joins in every $K(d_l)$, as desired.
 ]
 == Comparing different starting points <sec-ray-local>
 
@@ -85,7 +87,7 @@ The term at $y=0$ gives a finite upper bound for the meet. Intersect every other
 ]
 
 #cor([A test with one distant target],key:"distant-target")[
-  For $t<m$ and $y>=0$ put
+  For $B=K(0,0)$, $t<m$ and $y>=0$ put
   $ D_y=(S(a) and K(y e,-y m)) or B. $
   Then $r(D_y,R_e (t;a))->0$ as $y->infinity$.
 ]
@@ -111,7 +113,7 @@ Write $a+(e,0)$ for the base shifted in its vector coordinate, keeping its heigh
   $ A(a')= Y_0 or X_m or ⋁_(i=0)^(m-1) (X_i and Y_(i+1)). $
   Indeed $X_i=X_(i+1) or (X_i and Y_(i+1))$ by modularity, so one starts with $X_0 or Y_0$ and substitutes.
 
-  The term of $Y_(i+1)$ at parameter one lies in $A(a+b_(i+1)-delta)<=A(a+b_i)$. Consequently the $i$th intersection lies in $R_e (b_i;a+b_i)$ by #xr("localize-ray"). The two end tails have vanishing size as $b_0 -> -infinity$, $b_m -> infinity$, using parameter one in each ray and the scalar rank formula. This proves the required containment for $A(a')$. Let $delta$ decrease to zero.
+  The term of $Y_(i+1)$ at parameter one lies in $A(a+b_(i+1)-delta)<=A(a+b_i)$. Consequently the $i$th intersection lies in $R_e (b_i;a+b_i)$ by #xr("localize-ray"). The two end tails have vanishing size as $b_0 -> -infinity$, $b_m -> infinity$, using parameter one in each ray and height scaling. This proves the required containment for $A(a')$. Let $delta$ decrease to zero.
 ]
 
 #source[For the split, the ray formula and applications compare Rodgers, #link("https://www.everythingequation.com/publications/research-editions/measured-subspaces.pdf#page=101")[_An arithmetic system of measured subspaces_], Lemmas 5.12–5.13. Here the arbitrary base is retained throughout to describe how the laws vary when the starting vector changes. The proof of localization uses left continuity directly at the requested threshold.]

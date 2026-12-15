@@ -101,6 +101,7 @@
 #include "relative.typ"
 #include "interior.typ"
 #include "raycuts.typ"
+#include "moments.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
