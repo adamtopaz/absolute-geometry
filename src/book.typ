@@ -50,6 +50,7 @@
 #include "pivots.typ"
 #include "directions.typ"
 #include "weighted.typ"
+#include "additive.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"

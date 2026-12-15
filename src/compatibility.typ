@@ -113,7 +113,7 @@ This bracket is exactly the cost of looking in the direction $X$ at the finitely
 
 #source[For the starting hypotheses compare project 11, #raw("M17294.v827334") and #raw("w016441"). The scalar matrix laws at the primes are #raw("M64137.w988133"). Uniform fair-bit block permutations suffice for positive dyadic samples by #xr("matching"), using powers of two for common refinements. Invariance of image ranks then gives invariance of all linear questions by #xr("eliminate"). The independent sum in the input supplies the forgetting identity by #xr("forced-sum"). This explains the translation of the hypotheses. The output is the content of #raw("M35644.w058570") and #raw("M32461.v746865") on supported flags. Values on unsupported labels, if required as total functions, can be assigned zero. Compare #raw("M35659.w912216") for the stabilization. The bracket is #raw("M69642.w464261"). In the zeros project the extra pure sum condition #raw("M04735.w230002") is #xr("pair-reduction"), the pairing inequality #raw("M04735.w062931") is #xr("band-pairing"), and #raw("M22030.w347031") is the Frobenius identity of #xr("residue-symmetries").]
 
-The assembly theorem has an existence hypothesis. It does not derive the initial adelic entropy bound from the axioms of a Markov category. A degree *of rational subspaces*, as distinct from the filtered image degrees and the local lattice degrees, is also still to be constructed.
+The assembly theorem has an existence hypothesis. It does not derive the initial adelic entropy bound from the axioms of a Markov category. #xr("ch-additive") will construct a degree of rational subspaces from these data.
 
 #problems[
 #exercise([A trivial action on a line])[
