@@ -44,5 +44,6 @@
 #include "abc.typ"
 #include "bounds.typ"
 #include "applications.typ"
+#include "szpiro.typ"
 #include "weil.typ"
 #include "critical.typ"
