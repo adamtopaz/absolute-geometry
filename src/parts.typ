@@ -9,8 +9,9 @@
   ("ch-bundles","VIII","Bundles on the projective line"),
   ("ch-discrepancy","IX","Arithmetic of the marked line"),
   ("ch-wires","X","Geometry of tensor comparison"),
-  ("ch-variation","XI","Diophantine inequalities"),
-  ("ch-weil","XII","Prime sums and the critical line"),
+  ("ch-types","XI","From tensors to filtrations"),
+  ("ch-variation","XII","Diophantine inequalities"),
+  ("ch-weil","XIII","Prime sums and the critical line"),
 )
 #let chapname(h)=if h.has("label") {str(h.label)} else {""}
 #let marker(h)=partition.find(p=>p.first()==chapname(h))

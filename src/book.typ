@@ -92,6 +92,7 @@
 #include "precision.typ"
 #include "substitution.typ"
 #include "liouville.typ"
+#include "types.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
