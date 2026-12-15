@@ -35,6 +35,7 @@
 #include "building.typ"
 #include "purity.typ"
 #include "spectrum.typ"
+#include "dilation.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
