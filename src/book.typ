@@ -85,6 +85,7 @@
 #include "moving.typ"
 #include "kernel.typ"
 #include "tangent.typ"
+#include "plane.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
