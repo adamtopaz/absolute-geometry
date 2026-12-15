@@ -43,6 +43,7 @@
 #include "contact.typ"
 #include "inverse.typ"
 #include "grading.typ"
+#include "signed.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
