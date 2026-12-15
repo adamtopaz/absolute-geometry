@@ -43,5 +43,6 @@
 #include "certificate.typ"
 #include "abc.typ"
 #include "bounds.typ"
+#include "applications.typ"
 #include "weil.typ"
 #include "critical.typ"
