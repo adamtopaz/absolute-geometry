@@ -53,6 +53,7 @@
 #include "additive.typ"
 #include "coordinates.typ"
 #include "merge.typ"
+#include "tails.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
