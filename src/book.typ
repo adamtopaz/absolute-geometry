@@ -38,5 +38,6 @@
 #include "counting.typ"
 #include "determinant.typ"
 #include "elimination.typ"
+#include "interpolation.typ"
 #include "weil.typ"
 #include "critical.typ"
