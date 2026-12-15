@@ -47,6 +47,7 @@
 #include "compatibility.typ"
 #include "central.typ"
 #include "calculus.typ"
+#include "pivots.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
