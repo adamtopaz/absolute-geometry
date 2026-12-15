@@ -39,6 +39,7 @@
 #include "indices.typ"
 #include "ordered.typ"
 #include "reduction.typ"
+#include "rays.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
