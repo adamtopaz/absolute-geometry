@@ -56,6 +56,7 @@
 #include "tails.typ"
 #include "swaps.typ"
 #include "bundles.typ"
+#include "splitting.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
