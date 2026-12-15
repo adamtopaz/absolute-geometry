@@ -41,6 +41,7 @@
 #include "reduction.typ"
 #include "rays.typ"
 #include "contact.typ"
+#include "inverse.typ"
 #include "grading.typ"
 #include "variation.typ"
 #include "counting.typ"
