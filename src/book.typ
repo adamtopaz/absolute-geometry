@@ -64,6 +64,7 @@
 #include "realjets.typ"
 #include "perfection.typ"
 #include "relaxation.typ"
+#include "optimum.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
