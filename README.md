@@ -1,0 +1,33 @@
+# Absolute Geometry
+### Entropy, schemes and arithmetic
+
+[**Read the textbook (PDF)**](absolute-geometry.pdf) · [Download the PDF](https://raw.githubusercontent.com/adamtopaz/absolute-geometry/main/absolute-geometry.pdf) · [Typst source](src/book.typ)
+
+What should the product of two copies of $\operatorname{Spec}\mathbb Z$ over an absolute base remember? This graduate text begins with substitution of finite choices and builds a category of geometric objects in which one can ask this question. Two themes run through the book. The defect of additivity of multiplicative representatives produces entropy, divisors and Witt carries. Filtrations of information lead to linear questions, real ranks and degrees at the places of a number field.
+
+The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
+
+## Status and sources
+
+This is a working research text written with AI assistance. Its proposed geometry and proofs are subject to revision. The book separates arguments given in the text, classical results and results quoted from the [Alpöge–Anonymous–Claude arithmetic source](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html). Source guides identify the relevant Lean files. [Andrew Sutherland’s verification report](https://math.mit.edu/~drew/alpoge-anon-claude/) concerns the published Lean statements. The mathematical exposition and its comparisons in this book have not been formally verified. In particular, the deduction concerning the critical line uses a finite arithmetic estimate identified in that chapter.
+
+The source archive is not required to read or build the book.
+
+## Build the PDF
+
+For a quick build with Typst, run the following from the repository root.
+
+```sh
+typst compile src/book.typ absolute-geometry.pdf
+```
+
+For the edition in this repository, use Python 3.10 or newer in a virtual environment. The build uses Typst's bundled fonts and the date in [EDITION](EDITION).
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 build.py
+```
+
+To compare a fresh compilation with the checked-in PDF without changing the file, run `python3 build.py --check`. The source entry point is [src/book.typ](src/book.typ). Chapter order is given by its includes. [src/style.typ](src/style.typ), [src/parts.typ](src/parts.typ) and [src/front.typ](src/front.typ) control the page design, part divisions and front matter.
