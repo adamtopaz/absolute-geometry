@@ -68,6 +68,7 @@
 #include "parabolic.typ"
 #include "horizontal.typ"
 #include "crossing.typ"
+#include "insertion.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
