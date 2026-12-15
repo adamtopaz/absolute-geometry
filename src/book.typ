@@ -74,6 +74,7 @@
 #include "sectionheight.typ"
 #include "marked.typ"
 #include "evaluation.typ"
+#include "balance.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
