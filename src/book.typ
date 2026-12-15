@@ -59,6 +59,7 @@
 #include "splitting.typ"
 #include "saturation.typ"
 #include "variational.typ"
+#include "jetmetric.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
