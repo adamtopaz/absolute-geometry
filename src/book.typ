@@ -80,6 +80,7 @@
 #include "fourpoints.typ"
 #include "testing.typ"
 #include "nine.typ"
+#include "wires.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"

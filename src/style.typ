@@ -44,6 +44,7 @@
 #let prop(name, b, key:none) = stmt("Proposition", name, b, key:key, main:true)
 #let thm(name, b, key:none) = stmt("Theorem", name, b, key:key, main:true)
 #let imp(name, b, key:none) = stmt("Source theorem", name, b, key:key, cite:true)
+#let paper(name, b, key:none) = stmt("Preprint theorem", name, b, key:key, cite:true)
 #let ext(name, b, key:none) = stmt("Classical theorem", name, b, key:key, cite:true)
 #let cor(name, b, key:none) = stmt("Corollary", name, b, key:key, main:true)
 #let ex(name, b, key:none) = stmt("Example", name, b, key:key)
