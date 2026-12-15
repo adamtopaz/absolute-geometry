@@ -83,6 +83,7 @@
 #include "wires.typ"
 #include "modular.typ"
 #include "moving.typ"
+#include "kernel.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
