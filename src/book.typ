@@ -49,6 +49,7 @@
 #include "calculus.typ"
 #include "pivots.typ"
 #include "directions.typ"
+#include "weighted.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
