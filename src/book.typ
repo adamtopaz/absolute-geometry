@@ -70,6 +70,7 @@
 #include "crossing.typ"
 #include "insertion.typ"
 #include "discrepancy.typ"
+#include "laurent.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"

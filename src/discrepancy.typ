@@ -88,7 +88,7 @@ The following comparison avoids paying for a choice of basis in a kernel. It wil
 #thm([Comparison by a bounded map],key:"map-comparison")[
   Suppose $S subset.eq W^m$, $T subset.eq W^n$, $g S subset.eq T$ and $f g S=f T$. If $g$ has row sums of absolute values at most $A$, then
   $ err(f g,S)<=err(f,T)+n log(2+A). $
-  More generally, if the entries of $g$ have absolute value at most $H>0$, one has
+  Here $n$ may be replaced by the number of nonzero rows of $g$. More generally, if the entries of $g$ have absolute value at most $H>0$, one has
   $ err(f g,S)<=err(f,T)+r(f T)log H+n log(2+m). $
 ]
 
@@ -101,7 +101,7 @@ The following comparison avoids paying for a choice of basis in a kernel. It wil
 
   On $J ⊕ K$ the transformation $v(x,y)=(x,g x-y)$ preserves the subspace and is its own inverse, so $err(v,J ⊕ K)=0$. Projection to the second coordinate on this direct sum also has discrepancy zero. Its composite with $v$ is $u$. The composite kernel is the graph $G$ of $g$ on $J$. Therefore
   $ err(u,J ⊕ K)=-err(v,G)>=0, $
-  since $v$ on $G$ is projection to the first coordinate followed by adjoining zeros. The projection has nonpositive discrepancy. Now use the row bound for $u$ with $lambda=1$. This proves the first inequality. For the second, apply the first to $g slash H$ and use the scaling rule on the composite.
+  since $v$ on $G$ is projection to the first coordinate followed by adjoining zeros. The projection has nonpositive discrepancy. To bound $err(u,S ⊕ K)$, adjoin the rows of $g x-y$ corresponding to nonzero rows of $g$. By #xr("height-graph") this costs at most $log(2+A)$ per such row. Complete the output by keeping the other coordinates of $-y$ and projecting away the unused inputs. Changing signs costs zero by #xr("global-height"). Projection has nonpositive discrepancy. The correction in the chain rule vanishes, since on the kernel of $u$ all the adjoined coordinates are zero. This proves the first inequality. For the second, apply the first to $g slash H$ and use the scaling rule on the composite.
 ]
 
 #cor([Restriction to the attained image],key:"target-error")[
