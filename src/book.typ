@@ -35,5 +35,6 @@
 #include "building.typ"
 #include "purity.typ"
 #include "variation.typ"
+#include "counting.typ"
 #include "weil.typ"
 #include "critical.typ"
