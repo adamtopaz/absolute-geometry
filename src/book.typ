@@ -105,6 +105,7 @@
 #include "gaussian.typ"
 #include "shift.typ"
 #include "random-bases.typ"
+#include "passage.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
