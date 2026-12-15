@@ -5,8 +5,8 @@
   ("ch-binary","IV","Heights and configurations"),
   ("ch-experiments","V","The geometry of information"),
   ("ch-volumes","VI","Arithmetic degrees and reduction"),
-  ("ch-abc","VII","Diophantine inequalities"),
-  ("ch-weil","VII","Prime sums and the critical line"),
+  ("ch-variation","VII","Diophantine inequalities"),
+  ("ch-weil","VIII","Prime sums and the critical line"),
 )
 #let chapname(h)=if h.has("label") {str(h.label)} else {""}
 #let marker(h)=partition.find(p=>p.first()==chapname(h))

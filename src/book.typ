@@ -34,5 +34,6 @@
 #include "profiles.typ"
 #include "building.typ"
 #include "purity.typ"
+#include "variation.typ"
 #include "weil.typ"
 #include "critical.typ"

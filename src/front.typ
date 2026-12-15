@@ -78,17 +78,15 @@
   set par(justify:false,spacing:0pt,leading:0.37em)
   let cs=chaplist()
   let sections=query(heading.where(level:2)).filter(h=>h.body!=[Exercises])
-  for (i,ch) in cs.enumerate() {
+  let groups=cs.map(ch=>{
     let pt=marker(ch)
-    if pt!=none {
-      block(sticky:true,width:100%,above:15pt,below:3pt)[
+    block(breakable:false,width:132mm,above:0pt,below:0pt,inset:(top:10pt))[
+      #if pt!=none [
         #line(length:100%,stroke:0.6pt+rule)
         #v(6pt)
         #link(ch.location())[#uc(size:8pt)[Part #pt.at(1)]#h(11pt)#text(font:display,size:13pt,weight:"bold")[#pt.last()]]
-        #v(4pt)
+        #v(8pt)
       ]
-    }
-    block(breakable:false,width:100%,above:10pt,below:2pt)[
       #tocrow(ch,chapter:true)
       #v(4.4pt)
       #for h in sections.filter(h=>atchap(h.location())==atchap(ch.location())) {
@@ -96,6 +94,38 @@
         v(5.1pt)
       }
     ]
+  })
+  // Keep a chapter and its entries together. Balance the white space
+  // across the contents pages by minimizing the sum of squared gaps.
+  let heights=groups.map(g=>measure(g).height)
+  let costs=(0,)
+  let paths=((),)
+  for j in range(1,groups.len()+1) {
+    let total=0pt
+    let best=calc.inf
+    let breaks=()
+    for i in range(j).rev() {
+      total+=heights.at(i)
+      let free=(if i==0 {512pt} else {540pt}) - total
+      if free < 0pt {break}
+      let cost=costs.at(i)+calc.pow(free/1pt,2)
+      if cost < best {
+        best=cost
+        breaks=paths.at(i)+(i,)
+      }
+    }
+    costs.push(best)
+    paths.push(breaks)
+  }
+  let starts=paths.last()
+  for (i,g) in groups.enumerate() {
+    if i > 0 and i in starts {
+      pagebreak()
+      block(above:0pt,below:3pt,width:100%)[
+        #link(label("contents"))[#uc[Contents]]#h(1fr)#text(font:display,size:10pt,fill:gray,style:"italic")[continued]
+      ]
+    }
+    g
   }
 }
 
