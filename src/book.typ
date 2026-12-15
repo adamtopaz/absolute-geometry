@@ -90,6 +90,7 @@
 #include "markers.typ"
 #include "transfer.typ"
 #include "precision.typ"
+#include "substitution.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
