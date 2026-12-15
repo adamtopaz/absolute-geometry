@@ -94,3 +94,94 @@ In particular intersection is given by the stable value of the ordinary intersec
 #proof[
   For finite degree inputs, sums and restricted images agree by the formula with floors. The profile of the finite degree restricted inverse image is contained in the corresponding profile solution. Their lengths relative to the source coincide by the two exactness identities. They are finite, so strictness gives equality. Finally use #xr("scalar-lattice") on $P^(a+nu(q))$ and reduce to $a$ after multiplication. Its image agrees at $a$ with that of $P^a$ because $q O_(a+nu(q))+O_a=O_a$.
 ]
+== The local field acts <sec-complete-scalars>
+
+Put $(R,K)=(Zp,Qp)$ in the local case and $(R,K)=(QQ,QQ)$ for the trivial valuation. Extend $nu$ to $K^times$ by the ordinary valuation in the first case and by zero in the second.
+
+#thm([The coefficient ring of the bands],key:"complete-ring")[
+  One can use matrices over $R$ in the bounded solution calculus, and in the restricted operations and relative length identities on $cal(C)$. For every nonzero $q in R$,
+  $ q P=P[-nu(q)]. $
+]
+
+#proof[
+  At $p$ choose an integer $n>=b-a$. By #xr("band-elementary") the band $[O_a,O_b]$ is killed by $p^n$. A matrix over $Zp$ therefore acts through $ZZ slash p^n ZZ$. Any integral lift gives the same operations on the band, including restricted inverse images. These actions commute with reduction of the band, since the same lift can be used on a finite set of bands by taking $n$ large enough. In particular they commute with translations, using the same lifts at translated heights. All the arguments involving limits in #xr("stable-composition") and #xr("rel-profile") apply unchanged. For $q!=0$ first remove its unit factor, which acts invertibly on each designated subgroup and preserves it. Then use #xr("L-into-C").
+
+  For the trivial valuation, every nonzero integer acts as an automorphism of the band. Surjectivity and zero kernel follow from #xr("band-elementary") and rank-nullity. The same integer maps every distinguished subgroup onto itself by #xr("scalar-lattice"). Thus there is a rational action, compatible with reduction, and one may clear denominators in every system of equations.
+]
+
+#thm([A concrete local space],key:"local-realization")[
+  There is a $K$-vector space $V$ with distinguished $R$-submodules of $V^m$ representing the profiles in every arity. The representation is faithful, represents zero by zero and preserves the sums, intersections, direct sums, matrix images and restricted inverse images above. Every tuple in $V^m$ belongs to some profile. Under this interpretation the image by multiplication by $q in K^times$ is translation by $-nu(q)$.
+]
+
+#proof[
+  We give the changes needed in the witness construction of #xr("realization"). Work over $R$. The finite constraints $P_J$ on formal letters are profiles. Declare a linear expression $A v_J$ to belong to $U$ if $A P_J<=U$. This uses only a matrix image of a profile. Given a request $A v_J in H U$, extend every current constraint $P_D$ with $J subset.eq D$ by the subobject of $P_D ⊕ U$ on which
+  $ A v_J-H y=0. $
+  Its projection to the old coordinates is $P_D sect A_J^(-1)(H U)$, where $A_J$ selects and acts on the coordinates of $J$. This equals $P_D$ by the declaration. Compatibility with dropping old coordinates outside $J$ is the projection identity used in #xr("realization"). Both identities concern variables restricted to profiles, so #xr("rel-profile") applies.
+
+  Adjoin the witnesses and quotient by the expressions declared zero as in that proof. Each tuple of the resulting $R$-module belongs to a profile, namely the image of a constraint on its finitely many letters. For faithfulness take the *direct sum* over the failed inclusions, interpreting each profile by the direct sum of its interpretations. Every tuple still belongs to a profile, by adding its finitely many component bounds in the lattice. A witness can be taken with the same finite support. The resulting representation preserves all the stated operations.
+
+  Multiplication by a nonzero $q in R$ is injective. Indeed the kernel on a profile is itself a profile $T$, and $T[-nu(q)]=q T=0$ forces $T=0$. It is surjective because each tuple in $P$ has a preimage in $P[nu(q)]$. Thus the module is naturally a vector space over $K$. Taking inverse images under the bijection $q$ gives the assertion also for fractional scalars.
+]
+
+Real translation of profiles need not come from scalar multiplication on the representing space. At the prime $p$, multiplication by $p$ realizes precisely one unit of downward translation. The intermediate real levels are additional structure.
+
+#cor([Rational operations],key:"K-ops")[
+  Matrix images and restricted inverse images by $K$-matrices preserve profiles. They have the same relative length identity as in #xr("rel-profile"). If $A$ is injective on the coefficient coordinates, the entire inverse image $A^(-1)P$ is a profile.
+]
+
+#proof[
+  Clear the denominators and use the fact that common translation preserves relative length. For the last assertion choose a left inverse $B$ over $K$. Then $A^(-1)P$ is contained in the profile $B P$. This supplies the needed restriction.
+]
+
+== Allowing unrestricted variables <sec-free-directions>
+
+The whole vector space $V$ cannot be a profile. Otherwise it would contain every $O_t$ and its component at floor zero would have degree at least $t$ for every positive $t$. This observation controls the passage to unrestricted equations.
+
+For a coefficient subspace $D subset.eq K^m$ write $D(V)$ for the image of a basis matrix for $D$ on a power of $V$. This depends only on $D$. Enlarge the distinguished subgroups by allowing
+$ X=D(V)+P, quad P in cal(C)_m. $
+Let $pi_D$ be any surjective coefficient matrix with kernel $D$.
+
+#prop([Free directions],key:"ambient")[
+  The enlarged collection is closed under all finite linear operations over $K$, including unrestricted inverse images. The space $D=D_X$ is determined by $X$. On this collection set
+  $ rel(X,Y)=cases(
+    rel(pi_(D_Y) X,pi_(D_Y) Y) & D_X subset.eq D_Y,
+    infinity & "otherwise".
+  ) $
+  In the first line the arguments on the right are profiles. This definition is independent of choices. It gives a complete extended metric after symmetrization, with the identities in #xr("rel-profile") and with zero directed length precisely for inclusion.
+]
+
+#proof[
+  No profile contains $D(V)$ for a nonzero $D$, since one of its coordinate projections would contain $V$. Hence every coefficient subspace $E$ with $E(V)<=X$ lies in $D$, as seen by applying $pi_D$. This gives uniqueness and monotonicity. An invertible $K$-matrix preserves the relative length of two profiles by #xr("K-ops") applied also to its inverse. Thus a change of the quotient coordinates makes no difference.
+
+  Sums, direct sums and images are immediate. For a $K$-matrix $H$, membership in $H^(-1)Y$ means that $pi_(D_Y) H z$ belongs to the profile $pi_(D_Y) Y$. Choose a complement to the kernel of this matrix. The preimage on the complement is a profile by #xr("K-ops"), and we add the whole kernel direction. Intersections follow by taking inverse images of direct sums by the diagonal. In particular the direction of an inverse image is the inverse image of the direction, and intersections take the intersections of directions.
+
+  For nested triples relative lengths add. If one of the direction inclusions is strict in a nested chain, the length from the largest object to the smallest and one of the two partial lengths are both infinite. Otherwise take the common quotient. For the identity $rel(X,Y)=rel(X,X sect Y)$ the infinite case follows again from directions. If $D_X subset.eq D_Y$, pass first to the quotient by $D_X$. There $X$ becomes a profile. Imposing membership in $Y$ on it is the restricted inverse image of the profile modulo the remaining directions of $Y$. Apply #xr("K-ops") to this quotient map. The sum identity follows directly by quotienting by $D_Y$.
+
+  For the matrix identity compare $rel(H X,Y)$ with $rel(X,H^(-1)Y)$. The condition for both direction inclusions is $H D_X subset.eq D_Y$. When it holds, pass to the induced matrix between the quotient spaces by $D_X$ and $D_Y$. The two expressions agree by the profile identity, with the input restricted to the image of $X$ in the first quotient. Otherwise both are infinite.
+
+  Zero directed length now characterizes inclusion. The triangle inequality follows as for #xr("rank-calculus"), by bounding the two losses from $X$ to $X sect Y$ and from there to $X sect Y sect Z$. A Cauchy sequence eventually has one fixed direction. It converges by completeness of the profiles on the quotient. Taking a section of the quotient matrix gives an enlarged subgroup representing that limit.
+]
+
+#cor([Split matrices],key:"split-finite")[
+  In the finite degree lattice images by split surjections over $R$ and inverse images by split injections over $R$ are again of finite degree. Both operations commute with translations.
+]
+
+#proof[
+  If $H B=I$ over $R$, then $H O_a=O_a$. For $S$ above a floor $O_a$ the image $H S$ contains that floor and hence agrees with a restricted image. For general finite degree $S$ approximate by its truncations. Finite degree lattices form a closed subspace of profiles by completeness. For $R=Zp$ the restricted operation on a truncated input and with a fixed floor can be computed using an integral lift at sufficient precision. For $R=QQ$ clear denominators. Hence the argument applies over either ring. Finally $B^(-1)S=H S sect B^(-1)S$ because $H B=I$. Translation commutes with the operations on each band and therefore on their limits.
+]
+
+#source[The structures compared here are #raw("M03434.w961244"), #raw("M24585.w738040") and #raw("M52314.v556251") of project 11. The completion axiom follows because a monotone sequence of bounded total length is Cauchy. The sequence of reductions at nonpositive integral floors determines a unique profile by inserting all intermediate floors. The formulas in #xr("profile") and #xr("profile-complete") give the supremum and tail requirements. To restrict to integer matrices one simply forgets the additional matrix operations.]
+
+#exercises()
+
+#exercise([An unstable kernel])[
+  Compute the kernel of multiplication by $p$ on each $ZZ_p slash p^n ZZ_p$. Find its image in each strictly shorter quotient. Relate the result to injectivity in #xr("local-realization").
+]
+
+#exercise([Two orders of limits])[
+  Prove the stable composition assertion for a sum of two intersections directly. Specify which inclusion uses the intermediate floor $c$.
+]
+
+#exercise([Length on quotients])[
+  Let $D_X subset.eq D_Y$ and $H$ be a matrix inducing an isomorphism on the two ambient coefficient spaces. Prove $rel(H X,H Y)=rel(X,Y)$ by two methods, one using the definition and one using the matrix identity.
+]
