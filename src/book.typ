@@ -34,6 +34,7 @@
 #include "profiles.typ"
 #include "building.typ"
 #include "purity.typ"
+#include "spectrum.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
