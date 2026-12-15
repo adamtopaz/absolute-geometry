@@ -157,9 +157,9 @@ This is a working edition. The comparison with the arithmetic archive is a mathe
 #v(10pt)
 #intro[The intended reader knows graduate algebra and the basic language of schemes. Familiarity with elementary algebraic number theory, complex analysis and probability is useful. The constructions with sites, entropy and Witt vectors start from definitions.]
 
-#let route(title,body)=block(width:100%,above:13pt,below:6pt)[
-  #set text(size:10.3pt)
-  #set par(leading:0.48em)
+#let route(title,body)=block(width:100%,above:9pt,below:4pt)[
+  #set text(size:10.15pt)
+  #set par(leading:0.43em)
   #text(font:display,size:13pt,weight:"bold",fill:green)[#title]
   #v(1pt)
   #body

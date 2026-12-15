@@ -36,5 +36,6 @@
 #include "purity.typ"
 #include "variation.typ"
 #include "counting.typ"
+#include "determinant.typ"
 #include "weil.typ"
 #include "critical.typ"
