@@ -7,6 +7,8 @@ What should the product of two copies of $\operatorname{Spec}\mathbb Z$ over an 
 
 The [comparison at all primes](src/compatibility.typ) starts from an arithmetic rank on fair bits. A [Gaussian probability space on each block](src/central.typ) allows conditioning before or after reduction. The [global height of a linear subspace](src/additive.typ) comes from [ordered rational directions](src/directions.typ) and [weighted inequalities](src/weighted.typ). The [comparison with Plücker heights](src/coordinates.typ) leads to an entropy bound for sums and intersections. Integrating this inequality over the [cuts of two filtrations](src/merge.typ) gives an estimate in terms of [standard deviations](src/tails.typ). This leads to an inequality for [independent modifications at primes](src/swaps.typ).
 
+The [bundles on the projective line](src/bundles.typ) turn filtrations into orders of poles and zeros. The [slope distribution](src/splitting.typ) and [extensions over the marks](src/saturation.typ) have a [variational characterization](src/variational.typ) using jets and the degree of a moving subspace.
+
 The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
 
 ## Status and sources
