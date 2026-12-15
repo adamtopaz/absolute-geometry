@@ -76,6 +76,7 @@
 #include "evaluation.typ"
 #include "balance.typ"
 #include "nearby.typ"
+#include "constraints.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
