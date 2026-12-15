@@ -50,10 +50,10 @@ $ H(D,a)=H(D)+sum_k a_k r(U_k). $
   whose sum is $exp(L_k)$. Explicitly, for probabilities $p_i$ supported on positive $c_i$ one has $sum_i p_i log(c_i slash p_i)<=log sum_i c_i$ by concavity of the logarithm. The conditional part is zero if $r_k=1$.
 
   Summing the terms involving the weights gives
-  $ sum_(k,i) b_(k i)(a_i-a_k)=sum_i a_i(r_i-l_i). $
+  $ sum_(k,i) b_(k i)(a_i-a_k)=sum_i a_i (r_i-l_i). $
   The ordered bound now reads
   $ sum_i I(H_i,S_(i-1))<=
-     H(D)+sum_i ((1-r_i)L_i+a_i(r_i-l_i)). $
+     H(D)+sum_i ((1-r_i)L_i+a_i (r_i-l_i)). $
   Rearrangement proves the theorem.
 ]
 

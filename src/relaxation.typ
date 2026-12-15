@@ -8,7 +8,7 @@
 == The cost of a family <sec-family-cost>
 
 Use either choice of levels in #xr("level-convention"). For a representative $B$ of finite $b$ at some level, write $[B]$ for the resulting family in $cal(M)$. Define
-$ overline(b)(U)=sup_(eps>0) inf_(rho_gen ([B],U)<eps) b_0(B). $
+$ overline(b)(U)=sup_(eps>0) inf_(rho_gen ([B],U)<eps) b_0 (B). $
 The infimum ranges over all allowed levels and representatives. This function takes values in $[0,infinity]$. It vanishes at the zero and full families. It is lower semicontinuous. Indeed if the infimum in one neighborhood exceeds $c$, the same is true at nearby points using smaller neighborhoods. It is bounded above on each represented family by the cost of any representative.
 
 #prop([Submodularity after completion],key:"relaxed-submodular")[
@@ -23,24 +23,24 @@ The infimum ranges over all allowed levels and representatives. This function ta
 
 == The old degree is preserved <sec-cost-faithful>
 
-Consider first a test subbundle $B$ at level one. At a fixed index $f>=1$, a form $s$ belongs to $Gamma_f(B)$ precisely when $s(P) in B(P)$ at every $K$-point. Indeed the induced section of the locally free quotient vanishes on a dense set and hence vanishes. The test therefore gives an identity in the ranked lattice,
+Consider first a test subbundle $B$ at level one. At a fixed index $f>=1$, a form $s$ belongs to $Gamma_f (B)$ precisely when $s(P) in B(P)$ at every $K$-point. Indeed the induced section of the locally free quotient vanishes on a dense set and hence vanishes. The test therefore gives an identity in the ranked lattice,
 $ Gamma_f (B)= ⋀_(P in C(K)) ev_P^(-1) B(P). $
-To justify the infinite meet, use the representation only for the individual inclusions. The meet is a distinguished subspace, its vectors satisfy each condition, and so it is contained in $Gamma_f(B)$. The converse follows from the inclusions in the other direction. There is no need for the representation to preserve arbitrary intersections.
+To justify the infinite meet, use the representation only for the individual inclusions. The meet is a distinguished subspace, its vectors satisfy each condition, and so it is contained in $Gamma_f (B)$. The converse follows from the inclusions in the other direction. There is no need for the representation to preserve arbitrary intersections.
 
 #lem([Finite tests for a lower bound],key:"finite-degree-test")[
   Given $eps>0$, there exist $f>=1$ and a finite set $T$ of $K$-points such that every system $D$ at any level $q$ satisfies
-  $ b(D) slash q >= b(B)-eps-(f+card T) rho_gen([D],[B]). $
+  $ b(D) slash q >= b(B)-eps-(f+card T) rho_gen ([D],[B]). $
 ]
 
 #proof[
-  Choose $f$ with $b(B)=f r_B-r(Gamma_f(B))$ and then a finite set $T$ for which the intersection of the corresponding conditions has rank at most $r(Gamma_f(B))+eps$. This is possible by continuity of rank on decreasing finite meets.
+  Choose $f$ with $b(B)=f r_B-r(Gamma_f (B))$ and then a finite set $T$ for which the intersection of the corresponding conditions has rank at most $r(Gamma_f (B))+eps$. This is possible by continuity of rank on decreasing finite meets.
 
   Upstairs take forms in index $q f$. At the point over each $P in T$, require the length-$q$ jet to belong to the jets of $pi_q^* B$. By the residue decomposition of #xr("system-pull-rank") the constraint space for all points has rank at most
-  $ q(r(Gamma_f(B))+eps). $
+  $ q(r(Gamma_f (B))+eps). $
   To see the simultaneous assertion, identify the forms with $S_(q-1) otimes pi_q^* S_(f-1)$ in the polynomial coordinates. At each point the condition is that all $q$ components evaluate downstairs in $B(P)$. The basis used for $S_(q-1)$ can change with the point, since the same subspace is prescribed in every component.
 
-  Put $eta=rho_gen([D],[B])$. Replacing each jet condition by that of $D$ increases the rank of the intersection by at most $q eta$ per point, by #xr("degree-loss") and contraction under inverse images and intersections. The new intersection contains $D_(q f)$. Thus
-  $ r(D_(q f)) slash q <= r(Gamma_f(B))+eps+(card T)eta. $
+  Put $eta=rho_gen ([D],[B])$. Replacing each jet condition by that of $D$ increases the rank of the intersection by at most $q eta$ per point, by #xr("degree-loss") and contraction under inverse images and intersections. The new intersection contains $D_(q f)$. Thus
+  $ r(D_(q f)) slash q <= r(Gamma_f (B))+eps+(card T)eta. $
   Subtract from $f r_D$, use $r_D>=r_B-eta$ and apply #xr("system-degree").
 ]
 
@@ -58,7 +58,7 @@ The use of jets in the proof explains why testing only the ordinary evaluations 
 == Approximating a filtration <sec-cost-approx>
 
 Use the complete cone $Filt(cal(M))$ of #xr("fil-complete") on the moving lattice. Its metric is denoted by $d_gen$. Evaluation at a point preserves ranks, order and limits of monotone sequences. It therefore gives a square-integrable filtration in the original coefficient geometry. The evaluation is a contraction since intersections can only enlarge. In fact,
-$ d_gen(F,G)=sup_P d(F_P,G_P)=lim_P d(F_P,G_P), $
+$ d_gen (F,G)=sup_P d(F_P,G_P)=lim_P d(F_P,G_P), $
 where the limit is cofinite. For finite filtrations this follows from #xr("moving-lattice") by expanding the pairings into intersections. The formula for general filtrations follows by uniform approximation using the contractions.
 
 Define
@@ -67,7 +67,7 @@ The integrand is measurable because the chain of cuts is left-continuous for ran
 
 #lem([Simultaneous approximation],key:"cost-recovery")[
   Every $F in Filt(cal(M))$ can be approximated in $d_gen$ by finite filtrations $F_n$ of actual systems, using a single level in each $F_n$. If $overline(b)(F)$ is finite, they can be chosen with
-  $ b_0(F_n) arrow.r overline(b)(F). $
+  $ b_0 (F_n) arrow.r overline(b)(F). $
 ]
 
 #proof[
@@ -82,10 +82,10 @@ The integrand is measurable because the chain of cuts is left-continuous for ran
 
 == The complete functional <sec-complete-functional>
 
-The quantities $L^0_P(F,Z)$ on finite representatives have the mixed Lipschitz estimate #xr("long-real") with the same constant one. Indeed the factor $q$ in the input distance is cancelled by the normalization. They therefore extend uniquely to all $F$ in the complete cone, with
-$ abs(L^0_P(F,Z))<=norm(F) norm(Z). $
+The quantities $L^0_P (F,Z)$ on finite representatives have the mixed Lipschitz estimate #xr("long-real") with the same constant one. Indeed the factor $q$ in the input distance is cancelled by the normalization. They therefore extend uniquely to all $F$ in the complete cone, with
+$ abs(L^0_P (F,Z))<=norm(F) norm(Z). $
 For a finite list of marked points with square-integrable inputs write
-$ Delta_Z(F)=sum_v L^0_(P_v)(F,Z_v)-overline(b)(F), $
+$ Delta_Z (F)=sum_v L^0_(P_v)(F,Z_v)-overline(b)(F), $
 with value $-infinity$ if the cost is infinite.
 
 #thm([A closed concave functional],key:"closed-degree")[

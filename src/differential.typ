@@ -62,7 +62,7 @@ On a curve the logarithmic bundle consists of forms with at worst simple poles o
 ]
 
 #prop([Several marked values])[
-  With the same separability hypothesis and a set $B subset.eq bb(P)^1(k)$ of $r>=3$ values,
+  With the same separability hypothesis and a set $B subset.eq bb(P)^1 (k)$ of $r>=3$ values,
   $ (r-2)h_C (x) <= 2g-2 + card f^(-1) B. $
 ]
 #proof[
@@ -104,7 +104,7 @@ Use affine coordinates $x_1,dots,x_d$ and set $x_(d+1)=1-sum_(i=1)^d x_i$. In $b
 
 #cor([Sections of the logarithmic canonical bundle])[
   Under the assumptions of #xr("log-compare"), for each $m>=1$,
-  $ dimm H^0(Y,ox_Y (m(K_Y+D))) >= binom(m+d,d). $
+  $ dimm H^0 (Y,ox_Y (m(K_Y+D))) >= binom(m+d,d). $
   In particular the logarithmic canonical divisor is big.
 ]
 
@@ -127,7 +127,7 @@ Use affine coordinates $x_1,dots,x_d$ and set $x_(d+1)=1-sum_(i=1)^d x_i$. In $b
 ]
 
 #exercise([A family of logarithmic forms])[
-  Show that permuting the $d+2$ hyperplanes and repeating the construction of $omega$ produces sections spanning $H^0(bb(P)^d,omega_(bb(P)^d) (B))$. What are their divisors?
+  Show that permuting the $d+2$ hyperplanes and repeating the construction of $omega$ produces sections spanning $H^0 (bb(P)^d,omega_(bb(P)^d) (B))$. What are their divisors?
 ]
 
 #exercise([The changing base field])[

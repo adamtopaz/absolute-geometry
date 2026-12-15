@@ -22,7 +22,7 @@ Thus the curve becomes the Legendre curve of parameter $b slash c$ after adjoini
 ]
 
 #proof[
-  The discriminant is sixteen times the squared product of the differences of the three finite roots. For $Y^2=X^3+u X^2+v X$ one has $c_4=16(u^2-3v)$, giving the formula. At an odd prime dividing $a b c$ exactly two roots coincide, and $c_4$ is a unit. The reduced cubic has a node. Such a model is already minimal, as lowering the discriminant would require divisibility of $c_4$ by $p^4$. The assertion at every other odd prime follows from the discriminant. For the trace, the quadratic character sum for the double cover is multiplied by $chi_p(c^3)=chi_p(c)$ when passing from the Legendre equation to this one. Use #xr("legendre-trace").
+  The discriminant is sixteen times the squared product of the differences of the three finite roots. For $Y^2=X^3+u X^2+v X$ one has $c_4=16(u^2-3v)$, giving the formula. At an odd prime dividing $a b c$ exactly two roots coincide, and $c_4$ is a unit. The reduced cubic has a node. Such a model is already minimal, as lowering the discriminant would require divisibility of $c_4$ by $p^4$. The assertion at every other odd prime follows from the discriminant. For the trace, the quadratic character sum for the double cover is multiplied by $chi_p (c^3)=chi_p (c)$ when passing from the Legendre equation to this one. Use #xr("legendre-trace").
 ]
 
 We will need a few standard facts about minimal Weierstrass equations over $QQ$. For clarity we specify all the input about conductors used below.
@@ -73,7 +73,7 @@ The signed triple $A=B+C$ divided by $g$ is primitive. Let $R=rad(abs(A B C) sla
 ]
 
 #proof[
-  Write $f=v_p(N_E)$ and $u=v_p(g)=min(3alpha,2beta)$. For any nonnegative integers $alpha,beta$ one has
+  Write $f=v_p (N_E)$ and $u=v_p (g)=min(3alpha,2beta)$. For any nonnegative integers $alpha,beta$ one has
   $ u-alpha-beta <= min(alpha slash 2,beta slash 3). $
   This follows by considering which of $3alpha,2beta$ is smaller. Since the left side is integral, #xr("minimality-c") bounds it by one for $p>=5$ and three for $p=2,3$.
 

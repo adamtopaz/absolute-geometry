@@ -11,7 +11,7 @@
 
 Let $K$ be an infinite field. Use a ranked linear geometry over $K$ with ambient object $W$ of rank one. The main examples will use $QQ$ and $Fbar_p$. In the representation of #xr("realization"), write $V$ for the vector space representing $W$. The distinguished subspaces of $V^n$ carry the real rank $r$. They are closed under the finite operations used to state linear conditions with witnesses.
 
-We work on the ordinary scheme $C=pr_K$, with homogeneous coordinates $X,Y$. Its usual opens and vector bundles are available on the scheme side of #xr("ch-charts"). Take distinct $K$-points $P_1,...,P_k$. For each choose an invertible matrix $g_v$ with rows the linear forms $u_v,w_v$, so $u_v(P_v)=0$. A parameter at $P_v$ is $t_v=u_v slash w_v$.
+We work on the ordinary scheme $C=pr_K$, with homogeneous coordinates $X,Y$. Its usual opens and vector bundles are available on the scheme side of #xr("ch-charts"). Take distinct $K$-points $P_1,...,P_k$. For each choose an invertible matrix $g_v$ with rows the linear forms $u_v,w_v$, so $u_v (P_v)=0$. A parameter at $P_v$ is $t_v=u_v slash w_v$.
 
 #defn([A bundle with prescribed local orders],key:"flag-bundle")[
   At $P_v$ choose a filtration $Z_v$ on $W$ with integer weights in $[-R_v,R_v]$, $R_v$ a nonnegative integer. Set
@@ -31,7 +31,7 @@ Here $E_(P_v)$ denotes the stalk. We use $E|_P$ for a fiber. Replacing a paramet
 ]
 
 #proof[
-  At one mark choose vector space complements $V_i$ in $Z_v(i)=V_i ⊕ Z_v(i+1)$. In a neighborhood with the other marks and the pole of $t_v$ removed, the sheaf is
+  At one mark choose vector space complements $V_i$ in $Z_v (i)=V_i ⊕ Z_v (i+1)$. In a neighborhood with the other marks and the pole of $t_v$ removed, the sheaf is
   $ ⨁_(i=-R_v)^(R_v) t_v^(-i) V_i otimes_K cal(O)_C. $
   These summands are free in this neighborhood. The extreme exponents give the two inclusions. Away from the marks the sheaf is trivial.
 ]
@@ -76,7 +76,7 @@ Thus $T_(v e)$ is truncation after the *inverse* of this matrix. For $g_v in SL_
 
 Define
 $ mu_v=av(Z_v), quad mu=sum_v mu_v, quad
-   h_e=r(A_e), quad b_e=r(H^1(C,E(e-m-1))). $
+   h_e=r(A_e), quad b_e=r(H^1 (C,E(e-m-1))). $
 The symbol $h_e$ denotes a rank. We continue to use $h(S)$ with a subspace argument for its arithmetic height.
 
 #thm([Riemann–Roch and interpolation],key:"ranked-rr")[
@@ -105,12 +105,12 @@ The symbol $h_e$ denotes a rank. We continue to use $h(S)$ with a subspace argum
 
 == Evaluation away from the marks <sec-p1-evaluate>
 
-For an unmarked point $P=(a:b)$ set $U_e(P)=ev_P A_e$, with $ev_P$ evaluation of the numerator in the given coordinates. A change of representative multiplies the values by a nonzero scalar. Write $ell_P=b X-a Y$ in this chapter.
+For an unmarked point $P=(a:b)$ set $U_e (P)=ev_P A_e$, with $ev_P$ evaluation of the numerator in the given coordinates. A change of representative multiplies the values by a nonzero scalar. Write $ell_P=b X-a Y$ in this chapter.
 
 #prop([Successive evaluations],key:"successive-eval")[
-  The subspaces $U_e(P)$ increase with $e$. For $e>=1$ there is an exact sequence
-  $ 0 arrow.r A_(e-1) arrow.r^(ell_P) A_e arrow.r^(ev_P) U_e(P) arrow.r 0. $
-  Thus $q_e=r(U_e(P))=h_e-h_(e-1)$ is independent of $P$. It is one for $e>=2m+1$.
+  The subspaces $U_e (P)$ increase with $e$. For $e>=1$ there is an exact sequence
+  $ 0 arrow.r A_(e-1) arrow.r^(ell_P) A_e arrow.r^(ev_P) U_e (P) arrow.r 0. $
+  Thus $q_e=r(U_e (P))=h_e-h_(e-1)$ is independent of $P$. It is one for $e>=2m+1$.
 ]
 
 #proof[

@@ -119,7 +119,7 @@ A certificate forcing positive loss consists of a finite combination giving an u
 #proof[
   The positive linear functionals taking $bold(1)$ to one are exactly the local degrees by construction, so inconsistency excludes them. In the other case put $P(z)=inf\{a:z<=a bold(1)\}$. Each generator lies between scalar multiples of $bold(1)$ by the standard columns and the bound by $J$. Thus every vector has upper and lower scalar bounds. Consistency implies $P$ is finite and $P(a bold(1))=a$.
 
-  This functional is sublinear. For any fixed $z$, there exists a linear functional $l<=P$ with $l(z)=P(z)$. Prescribe it first on the line through $z$, using $P(z)+P(-z)>=0$, and apply the real Hahn–Banach theorem. Such a functional is positive since $P(-b)<=0$ for $b>=0$. Applying the bound to both signs of $bold(1)$ gives $l(bold(1))=1$. Taking $z=[s]_p$ proves attainment. Finally the defining rules are closed affine constraints in the product of the compact intervals $[b_0(s),J(s)]$.
+  This functional is sublinear. For any fixed $z$, there exists a linear functional $l<=P$ with $l(z)=P(z)$. Prescribe it first on the line through $z$, using $P(z)+P(-z)>=0$, and apply the real Hahn–Banach theorem. Such a functional is positive since $P(-b)<=0$ for $b>=0$. Applying the bound to both signs of $bold(1)$ gives $l(bold(1))=1$. Taking $z=[s]_p$ proves attainment. Finally the defining rules are closed affine constraints in the product of the compact intervals $[b_0 (s),J(s)]$.
 ]
 
 #thm([Simultaneous realization],key:"simultaneous")[

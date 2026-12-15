@@ -18,8 +18,8 @@ The infimum is convenient since the ranks are real. We do not need it to be atta
 ]
 
 #proof[
-  Take $f$ large enough that both formulas for the ranks of sections have stabilized, and $f>=card T$. Enlarge $T$ to have $f$ points. The intersection $Gamma_f(B) sect Gamma_f(B')$ has rank at most $f r_min$. Indeed, evaluate both at any one point $P$. The image of the intersection has rank at most $r(B(P) sect B'(P))$ and the kernel is the intersection in the preceding index multiplied by $ell_P$. Iterate $f$ times and take the infimum. Thus
-  $ r(Gamma_f(B)+Gamma_f(B'))>=f(r_B+r_(B')-r_min)-b(B)-b(B'). $
+  Take $f$ large enough that both formulas for the ranks of sections have stabilized, and $f>=card T$. Enlarge $T$ to have $f$ points. The intersection $Gamma_f (B) sect Gamma_f (B')$ has rank at most $f r_min$. Indeed, evaluate both at any one point $P$. The image of the intersection has rank at most $r(B(P) sect B'(P))$ and the kernel is the intersection in the preceding index multiplied by $ell_P$. Iterate $f$ times and take the infimum. Thus
+  $ r(Gamma_f (B)+Gamma_f (B'))>=f(r_B+r_(B')-r_min)-b(B)-b(B'). $
   Evaluation of forms of degree $f-1$ at $f$ distinct points is injective. At each point the image lies in $B(P)+B'(P)$. Bound the same rank by the sum of these fiber ranks and use modularity. Removing the extra points only decreases the excess. Finiteness of the sum outside each prescribed error follows.
 ]
 
@@ -27,26 +27,26 @@ The cofinite limit has the role of generic intersection rank. This argument iden
 
 == The local contribution of a jet <sec-jet-reward>
 
-At a mark $P_v$ use $J_v(B)=J_(P_v,2R_v)(B)$ in the parameter $t_v$ and the allowed coefficient space $L_v$ from #xr("sec-p1-matrix"). Define
-$ l_v (B)=r(J_v(B) sect L_v)-R_v r_B, quad
+At a mark $P_v$ use $J_v (B)=J_(P_v,2R_v)(B)$ in the parameter $t_v$ and the allowed coefficient space $L_v$ from #xr("sec-p1-matrix"). Define
+$ l_v (B)=r(J_v (B) sect L_v)-R_v r_B, quad
   Delta_E (B)=sum_v l_v (B)-b(B). $
 The use of $R_v$ in this notation is harmless. Increasing it by one inserts a zero condition at the start of the jet and a free coefficient at the end. Requiring the first coefficient to vanish amounts to factoring out $t_v$ in the subbundle, since its quotient is locally free. The last free coefficient adds rank $r_B$, which cancels the change in the subtracted term.
 
 #prop([Degree of a generic subspace],key:"moving-degree")[
-  Let $A_f(B)=A_f sect Gamma_f (B)$. For all sufficiently large $f$,
-  $ r(A_f(B))=(f-m) r_B+Delta_E (B). $
+  Let $A_f (B)=A_f sect Gamma_f (B)$. For all sufficiently large $f$,
+  $ r(A_f (B))=(f-m) r_B+Delta_E (B). $
   In particular $Delta_E (0)=0$ and $Delta_E (VO)=mu$, where $VO$ denotes the full trivial bundle.
 ]
 
 #proof[
-  Choose $d$ as in #xr("test-subbundle") and take $f>=d+2m$. The map to the sum of the $J_v(B)$ from $Gamma_f(B)$ is onto. Write each target jet using the generators from $Gamma_d(B)$ with scalar jet coefficients. There are finitely many germs in these expressions. For each generator interpolate its scalar coefficients simultaneously at all marks by a form of degree $f-d$, using #xr("ranked-rr") for the scalar jet map. Frames in a product multiply, so the resulting section realizes the prescribed jets.
+  Choose $d$ as in #xr("test-subbundle") and take $f>=d+2m$. The map to the sum of the $J_v (B)$ from $Gamma_f (B)$ is onto. Write each target jet using the generators from $Gamma_d (B)$ with scalar jet coefficients. There are finitely many germs in these expressions. For each generator interpolate its scalar coefficients simultaneously at all marks by a form of degree $f-d$, using #xr("ranked-rr") for the scalar jet map. Frames in a product multiply, so the resulting section realizes the prescribed jets.
 
-  The image has rank $2m r_B$ by #xr("fiber-jet-rank"). The allowed part has rank $sum_v (l_v(B)+R_v r_B)$. Subtract the codimension of this part from $f r_B-b(B)$. This gives the assertion. The two special values follow also from the definitions.
+  The image has rank $2m r_B$ by #xr("fiber-jet-rank"). The allowed part has rank $sum_v (l_v (B)+R_v r_B)$. Subtract the codimension of this part from $f r_B-b(B)$. This gives the assertion. The two special values follow also from the definitions.
 ]
 
 #ex([Constant subspaces])[
   For $B=U otimes cal(O)_C$ with $U$ distinguished, $b(B)=0$. Its jets are independent copies of $U$ in the coefficient positions. Summing the ranks $r(U sect Z_v (R_v-j))$ and subtracting $R_v r(U)$ gives
-  $ l_v(B)=⟨1_U,Z_v⟩. $
+  $ l_v (B)=⟨1_U,Z_v⟩. $
   Thus the local jet formula extends the pairing with a fixed subspace.
 ]
 
@@ -59,15 +59,15 @@ The use of $R_v$ in this notation is harmless. Increasing it by one inserts a ze
 ]
 
 #proof[
-  First take $P$ unmarked. By #xr("successive-eval") the kernel on evaluating $A_i(B)$ is $ell_P A_(i-1)(B)$, since division also preserves the generic subspace of $B$. Its image is contained in $B(P) sect U_i(P)$. For large $f$ this gives
-  $ (f-m)r_B+Delta_E (B)<=sum_(i=1)^f r(B(P) sect U_i(P))
+  First take $P$ unmarked. By #xr("successive-eval") the kernel on evaluating $A_i (B)$ is $ell_P A_(i-1)(B)$, since division also preserves the generic subspace of $B$. Its image is contained in $B(P) sect U_i (P)$. For large $f$ this gives
+  $ (f-m)r_B+Delta_E (B)<=sum_(i=1)^f r(B(P) sect U_i (P))
      =(f-m)r_B+⟨1_(B(P)),Y_P⟩. $
   For the last equality each weight $s$ of $Y_P$ is counted $f-m+s$ times, with its mass on $B(P)$ given by the relative position law.
 
   If $B=B_j$, the image is precisely $U_(min(i,j))(P)$ by #xr("canonical-HN") and #xr("sat-sheaf"). The intersection on the right is this same space. This proves equality, and its right hand side for $B_j$ has the same value at the marks since the subspaces are nested with fixed ranks by #xr("every-fiber").
 
   For general $B$, at any $P$ the pairing is
-  $ -m r_B+sum_(i=1)^(2m) r(B(P) sect B_i(P)). $
+  $ -m r_B+sum_(i=1)^(2m) r(B(P) sect B_i (P)). $
   By #xr("moving-excess") it is at least its cofinite limit. The unmarked points are cofinite, so the bound holds everywhere.
 ]
 
@@ -87,7 +87,7 @@ Let $F$ be a finite decreasing filtration by test subbundles, left-continuous, f
 $ b(F)&=integral_RR b(F(s)) dif s, \
   L_v (F)&=integral_RR (l_v (F(s))-1_(s<0) mu_v) dif s, \
   Delta_E (F)&=sum_v L_v (F)-b(F). $
-These are finite sums, since the integrands vanish for sufficiently large $abs(s)$. In the first line we use $b(VO)=0$. For the second we use $l_v(VO)=mu_v$. Let $H_E$ denote the filtration with cuts $B_(e(s))$, equal to the full bundle at indices above $2m+1$. Thus $(H_E)_P=hat(Y)_P$.
+These are finite sums, since the integrands vanish for sufficiently large $abs(s)$. In the first line we use $b(VO)=0$. For the second we use $l_v (VO)=mu_v$. Let $H_E$ denote the filtration with cuts $B_(e(s))$, equal to the full bundle at indices above $2m+1$. Thus $(H_E)_P=hat(Y)_P$.
 
 #thm([The variational principle],key:"bundle-maximum")[
   The functional $Delta_E (F)-norm(F)^2 slash 2$ has maximum $norm(H_E)^2 slash 2$ attained uniquely by $H_E$. More precisely, at every $K$-point $P$,

@@ -71,7 +71,7 @@ The polynomial $f$ has degree $d+1$. Although these formulas use a coordinate, t
 
 #thm([Higher transversality],key:"hasse-slope")[
   At any ordinary $P$ the saturated slope filtration satisfies
-  $ J_(P,n)(H_E(s)) subset.eq
+  $ J_(P,n)(H_E (s)) subset.eq
        ⨁_(j=0)^(n-1) hat(Y)_P (s-j d) $
   for every $s in RR$ and $n>=1$.
 ]
@@ -88,13 +88,13 @@ The polynomial $f$ has degree $d+1$. Although these formulas use a coordinate, t
 
 == Measuring the change of a subspace <sec-slope-contact>
 
-One can already read a bound on contact from #xr("hasse-slope"). Suppose a section in the cut at $s$ has zero value at $P$ and all lower coefficients up to order $j-1$ vanish. Division by the $j$-th power of a local parameter stays in the same saturated subbundle. Its first nonzero coefficient therefore belongs to $hat(Y)_P(s)$, a sharper statement than mere membership in $hat(Y)_P(s-j d)$. The two statements concern different operations. The slope drop controls the later coefficients even in the presence of a nonzero earlier term.
+One can already read a bound on contact from #xr("hasse-slope"). Suppose a section in the cut at $s$ has zero value at $P$ and all lower coefficients up to order $j-1$ vanish. Division by the $j$-th power of a local parameter stays in the same saturated subbundle. Its first nonzero coefficient therefore belongs to $hat(Y)_P (s)$, a sharper statement than mere membership in $hat(Y)_P (s-j d)$. The two statements concern different operations. The slope drop controls the later coefficients even in the presence of a nonzero earlier term.
 
 #source[The divided derivatives and the order estimates correspond to project 11, #raw("M90125.w715349"), #raw("w253562"), #raw("w479522") and #raw("w854636"). The calculation at infinity accounts for the constant $k-2$. It is the same degree as in the logarithmic connection.]
 
 #problems[
 #exercise([The symbol of the operator])[
-  Check the formula $D_j(l s)=l D_j s+f l' D_(j-1) s$ for $j>=1$ and affine linear $l$. Interpret both terms as forms in the same twist.
+  Check the formula $D_j (l s)=l D_j s+f l' D_(j-1) s$ for $j>=1$ and affine linear $l$. Interpret both terms as forms in the same twist.
 ]
 
 #exercise([Two points])[

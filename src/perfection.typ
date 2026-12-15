@@ -79,14 +79,14 @@ On a test filtration, $pi_q^* F$ will mean pulling back just the systems, withou
 
 #prop([Scale of the local functional],key:"jet-scale")[
   For every square-integrable $Z$ and finite test filtration by systems $F$,
-  $ L_(P^(1 slash q))(pi_q^* F,q Z)=q L_P(F,Z), quad
+  $ L_(P^(1 slash q))(pi_q^* F,q Z)=q L_P (F,Z), quad
      b(pi_q^* F)=q b(F). $
 ]
 
 #proof[
   Use the long-jet formula #xr("long-real") in lengths $q n$. In the residue class $i$ the jet filtration is $J_n F$. The translating filtration there has weights
   $ q Z+(q j+i)=q(Z+j)+i $
-  in position $j$. Thus it is $q T_n(Z)+i$. The scalar shift cancels in the difference of the two pairings with $Z$ and with zero. There are $q$ identical differences each multiplied by $q$, and one divides by $q n$. This proves the first identity. Integrate the degree identity in #xr("system-pull-rank") for the second.
+  in position $j$. Thus it is $q T_n (Z)+i$. The scalar shift cancels in the difference of the two pairings with $Z$ and with zero. There are $q$ identical differences each multiplied by $q$, and one divides by $q n$. This proves the first identity. Integrate the degree identity in #xr("system-pull-rank") for the second.
 ]
 
 There are two scalings in the slope problem. Pullback alone multiplies the degree of a moving family by $q$. Scaling the threshold labels by $q$ as well multiplies its integrated degree by $q^2$, exactly the change in the squared norm.
@@ -106,7 +106,7 @@ Every finite system of scalar operations occurs at some level, so #xr("moving-fi
   In the ordinary construction over an infinite field take just level $q=1$. In the perfect construction take the tower over an infinite perfect field of characteristic $p>0$. Denote either resulting complete lattice in arity one by $cal(M)$, specifying the levels when necessary. For a representative $B$ at level $q$ use
   $ b_0 (B)=b(B) slash q, quad
     l^0_P (B,Z)=q^(-1) l_(P^(1 slash q))(B,q Z). $
-  On a finite filtration at one level use $b_0(F)=b(F) slash q$ and define $L^0_P(F,Z)$ by the same normalization of $L$. These expressions agree after pullback by #xr("jet-scale"). We still distinguish a representative from its family when discussing $b_0$.
+  On a finite filtration at one level use $b_0 (F)=b(F) slash q$ and define $L^0_P (F,Z)$ by the same normalization of $L$. These expressions agree after pullback by #xr("jet-scale"). We still distinguish a representative from its family when discussing $b_0$.
 ]
 
 #source[For relative Frobenius see the #link("https://stacks.math.columbia.edu/tag/0CC6")[Stacks Project, Tag 0CC6]. The power data in project 11 are #raw("M75980.w143928"), with the identity allowed as well. Compare #raw("M48645.w889322.pull"), #raw("M99299.w248917"), #raw("M52771.w816994") and #raw("M57330.w407179"). The inverse powers on the marked points are essential because the power map fixes the coefficient field as a field of scalars.]
@@ -117,6 +117,6 @@ Every finite system of scalar operations occurs at some level, so #xr("moving-fi
 ]
 
 #exercise([How the test changes])[
-  For an integral input $Z$ at a mark $P$, compare $L^0_P(F,Z)$ for a level-one family with the value after pulling that family back and multiplying all its threshold labels by $q$. Which part of the comparison is linear in the labels?
+  For an integral input $Z$ at a mark $P$, compare $L^0_P (F,Z)$ for a level-one family with the value after pulling that family back and multiplying all its threshold labels by $q$. Which part of the comparison is linear in the labels?
 ]
 ]

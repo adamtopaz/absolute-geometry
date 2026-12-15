@@ -10,27 +10,27 @@
 
 We work in arity one. A finite filtration by saturated systems will mean a nested, left-continuous finite list of cuts of finite $b$, with full and zero end conditions. For now these are actual systems. Two representatives of a moving subspace can have different degrees, as in #xr("sec-generic-lattice").
 
-For an integral finite $Z$ use $l_P(B,Z)$ and $L_P(F,Z)$ as in #xr("sec-long-jet"), using the jets of systems. All jet operations required there still hold. For instance the kernel of truncation $J_n(B) arrow.r J_d(B)$ for $0<=d<=n$ is $t^d J_(n-d)(B)$ under the coefficient identification. This follows by division at finite indices and passage to the increasing suprema. The proof of #xr("jet-limit") therefore applies. The first inequality of #xr("jet-contraction") now follows directly from #xr("degree-loss"), so #xr("jet-lipschitz") holds as well.
+For an integral finite $Z$ use $l_P (B,Z)$ and $L_P (F,Z)$ as in #xr("sec-long-jet"), using the jets of systems. All jet operations required there still hold. For instance the kernel of truncation $J_n (B) arrow.r J_d (B)$ for $0<=d<=n$ is $t^d J_(n-d)(B)$ under the coefficient identification. This follows by division at finite indices and passage to the increasing suprema. The proof of #xr("jet-limit") therefore applies. The first inequality of #xr("jet-contraction") now follows directly from #xr("degree-loss"), so #xr("jet-lipschitz") holds as well.
 
 #defn([Rounding at a point],key:"rounded-jet")[
   For a real finite filtration $Z$ let $Z_theta$ have weight $floor(x+theta)$ at a step with weight $x$, for $0<=theta<1$. Use the same $theta$ throughout the filtration. Define
-  $ l_P(B,Z)=integral_0^1 l_P(B,Z_theta) dif theta, quad
-    L_P(F,Z)=integral_0^1 L_P(F,Z_theta) dif theta. $
+  $ l_P (B,Z)=integral_0^1 l_P (B,Z_theta) dif theta, quad
+    L_P (F,Z)=integral_0^1 L_P (F,Z_theta) dif theta. $
 ]
 
 These are finite sums. The lower-end subtraction for $F$ is consistent because $integral_0^1 floor(x+theta) dif theta=x$. In particular the full system contributes $av(Z)$ to $l_P$, and zero input contributes zero on every system.
 
 #thm([Long jets for arbitrary weights],key:"long-real")[
   For a finite filtration by systems $F$ and any square-integrable input $Z$, we have
-  $ L_P(F,Z)=lim_(n arrow.r infinity)
+  $ L_P (F,Z)=lim_(n arrow.r infinity)
      frac(⟨J_n F,T_n (Z)⟩-⟨J_n F,T_n (0)⟩,n), $
   where for general $Z$ the left hand side is the continuous extension of #xr("rounded-jet"). Moreover
-  $ abs(L_P(F,Z)-L_P(F,Z')-L_P(G,Z)+L_P(G,Z'))
-        <= d_gen(F,G) d(Z,Z'). $
+  $ abs(L_P (F,Z)-L_P (F,Z')-L_P (G,Z)+L_P (G,Z'))
+        <= d_gen (F,G) d(Z,Z'). $
 ]
 
 #proof[
-  For a finite $Z$, the weights $x+j$ in $T_n(Z)$ become $floor(x+j+theta)=floor(x+theta)+j$ under rounding. The ordering of all these weights is preserved, with possible ties. The pairing with any fixed filtration is linear in the weights along a fixed chain by #xr("sec-grid"). Thus the expression at each $n$ is exactly the integral of its analogues for $Z_theta$. Only finitely many different rounded inputs occur. The integral formula follows from the integral-weight case.
+  For a finite $Z$, the weights $x+j$ in $T_n (Z)$ become $floor(x+j+theta)=floor(x+theta)+j$ under rounding. The ordering of all these weights is preserved, with possible ties. The pairing with any fixed filtration is linear in the weights along a fixed chain by #xr("sec-grid"). Thus the expression at each $n$ is exactly the integral of its analogues for $Z_theta$. Only finitely many different rounded inputs occur. The integral formula follows from the integral-weight case.
 
   At fixed $n$ the mixed inequality holds for the normalized expression by the four-point argument of #xr("jet-lipschitz"). It is important to apply this estimate to the real weights before taking the limit. For fixed $F$ the expressions are thus Lipschitz in $Z$ with common constant $norm(F)$, by taking $G=0$. Approximation by finite filtrations proves convergence for every $Z$ and gives the claimed inequality.
 ]
@@ -39,7 +39,7 @@ In particular $L_P$ depends only on the class of a test filtration in the moving
 
 #ex([A nonintegral line])[
   Let $0<c<1$ and $Z=c 1_U$. The local term is
-  $ l_P(B,Z)=c r(B(P) sect U). $
+  $ l_P (B,Z)=c r(B(P) sect U). $
   Indeed the rounded input is zero or $1_U$. In the latter case with radius one, the two coefficient conditions are $U,W$. The second position contributes $r_B$, which cancels the subtracted term. Thus until the first full order has been reached only the fiber enters.
 ]
 

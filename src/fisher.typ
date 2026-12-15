@@ -87,7 +87,7 @@ We isolate the real-variable argument. Its hypotheses involve only ordinary conc
   The Hessian of $h$, evaluated on the vectors $(1,t)$ and $(1,s)$, has diagonal entries $g''(s)$ and $g''(t)$. Its off-diagonal entry is $-h_v$, by differentiating the identity once in each variable. Negative semidefiniteness and $a=-g''>=0$ give
   $ (frac(1,t-s) integral_s^t a(x) dif x)^2 <= a(s) a(t). $
 
-  If $a$ vanishes at one point, the integral inequality forces it to vanish everywhere. Otherwise take $s=x-r$, $t=x+r$. The mean is $a(x)+r^2 a''(x) slash 6+o(r^2)$. The right side is $a^2+r^2(a a''-(a')^2)+o(r^2)$, evaluated at $x$. It follows that $2a a''>=3(a')^2$, or $(a^(-1 slash 2))''<=0$. A positive concave function on the whole real line is constant, since a nonzero secant slope would force it to become negative in one direction. Thus $g''$ is constant.
+  If $a$ vanishes at one point, the integral inequality forces it to vanish everywhere. Otherwise take $s=x-r$, $t=x+r$. The mean is $a(x)+r^2 a''(x) slash 6+o(r^2)$. The right side is $a^2+r^2 (a a''-(a')^2)+o(r^2)$, evaluated at $x$. It follows that $2a a''>=3(a')^2$, or $(a^(-1 slash 2))''<=0$. A positive concave function on the whole real line is constant, since a nonzero secant slope would force it to become negative in one direction. Thus $g''$ is constant.
 
   For the general case choose nonnegative smooth mollifiers $rho_epsilon$ of integral one supported on $[-epsilon,epsilon]$. Smooth the pair by
   $ g_epsilon (t)&=integral_RR g(t+w)rho_epsilon (w) dif w, \
@@ -156,7 +156,7 @@ The field-theoretic corrections can be highly discontinuous in the usual topolog
 
 #proof[
   The first condition gives the other two by the maximum entropy bound for laws on two and four letters. If $B!=0$, choose $x in K$ with $B(dx x,dx x)>0$. For each integer $n>=1$ choose a rational $q_n$ with $t_n=n x-q_n$ in the given interval. The residual binary cost is
-  $ frac(n^2 B(dx x,dx x), t_n(1-t_n)) >= 4 n^2 B(dx x,dx x). $
+  $ frac(n^2 B(dx x,dx x), t_n (1-t_n)) >= 4 n^2 B(dx x,dx x). $
   This excludes boundedness. For the third condition take the coupling
   $ 1/2 mat(t_n,1-t_n;1-t_n,t_n). $
   The marginals are fair. The chain rule gives joint cost $E(U_2)+E(t_n,1-t_n)$, which is unbounded, a contradiction.
@@ -206,7 +206,7 @@ is the pullback of a Riemannian metric on the open simplex. It may be degenerate
 #proof[
   At the uniform law on $n>=2$ letters a permutation-invariant form on $sum v_i=0$ is $c_n sum v_i^2$. Indeed extend it by zero on the constant line. The matrix then has constant diagonal and constant off-diagonal entries. Splitting every letter into $k$ equal parts gives $c_n=c_(n k) slash k$. Common multiples show $c_n=c n$ for a single $c>=0$.
 
-  For a rational law $a_i=m_i slash N$, split each letter into $m_i$ equal parts. The resulting form is $c N sum_i m_i(v_i slash m_i)^2=c sum_i v_i^2 slash a_i$. Rational laws are dense, and continuity finishes the proof. The tangent space of the one-letter simplex is zero.
+  For a rational law $a_i=m_i slash N$, split each letter into $m_i$ equal parts. The resulting form is $c N sum_i m_i (v_i slash m_i)^2=c sum_i v_i^2 slash a_i$. Rational laws are dense, and continuity finishes the proof. The tangent space of the one-letter simplex is zero.
 ]
 
 This is the finite-simplex argument for Čencov's theorem. See the discussion of congruent embeddings in #link("https://arxiv.org/abs/1404.0198")[Montúfar, Rauh and Ay]. On a fixed field the freedom in #xr("fisher-classification") concerns the form used to contract the algebraic differentials. On a smooth simplex the preceding uniqueness concerns the metric on variations of the probabilities themselves.
@@ -214,7 +214,7 @@ This is the finite-simplex argument for Čencov's theorem. See the discussion of
 #problems[
 
 #exercise([Second logarithmic derivative])[
-  Let $D:K arrow.r K$ be an ordinary derivation. Check that $ell(x)=D^2(x) slash x-(D(x) slash x)^2$ is a homomorphism on $K^times$. Show that its cost is $sum_i (D a_i)^2 slash a_i$, omitting zeros. Why does it suffice to take sums of these examples in finite transcendence degree if real linear combinations of the partial derivatives are allowed as velocities?
+  Let $D:K arrow.r K$ be an ordinary derivation. Check that $ell(x)=D^2 (x) slash x-(D(x) slash x)^2$ is a homomorphism on $K^times$. Show that its cost is $sum_i (D a_i)^2 slash a_i$, omitting zeros. Why does it suffice to take sums of these examples in finite transcendence degree if real linear combinations of the partial derivatives are allowed as velocities?
 ]
 
 #exercise([A field of equality])[

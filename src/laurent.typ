@@ -9,12 +9,12 @@
 == Restriction of an evaluation map <sec-restricted-row>
 
 Let $f$ be a rational matrix on $S subset.eq W^m$, with image a whole coordinate space $W^n$. For $U subset.eq W^n$ write
-$ S_U=S sect f^(-1) U, quad e_f(U)=err(f,S_U). $
+$ S_U=S sect f^(-1) U, quad e_f (U)=err(f,S_U). $
 Here $S$ is understood in the notation. The cases $U=0,W^n$ give zero and $err(f,S)$ respectively.
 
 #prop([Adjoining an extra summand],key:"extra-row")[
   Let $c in QQ^times$. Form $g(x,y)=f x+c y$ on $S ⊕ U$ and let $K$ be its kernel there. If $pi$ denotes the first projection, then
-  $ e_f(U)=err(f,S)-err(g,S ⊕ U)+r(U)log abs(c)-err(pi,K). $
+  $ e_f (U)=err(f,S)-err(g,S ⊕ U)+r(U)log abs(c)-err(pi,K). $
   If all absolute row sums of $f$ are at most $A$, then
   $ 0<=-err(pi,K)<=n log(1+A slash abs(c)). $
 ]
@@ -34,7 +34,7 @@ This identity converts a restriction on the output into the addition of a new in
 Take an integral filtration $Z$ of finite questions with weights in $[-R,R]$. Write $mu_Z=av(Z)$. For $x in QQ^times$ with $abs(x)>=1$ put
 $ S(Z,R)=⨁_(i=-R)^R Z(i), quad
   f_x (v)=sum_(i=-R)^R x^i v_i, quad
-  e_x(U;Z,R)=err(f_x,S(Z,R)_U). $
+  e_x (U;Z,R)=err(f_x,S(Z,R)_U). $
 The bottom summand $Z(-R)$ equals $W$, so this map is onto. Throughout the chapter powers may be negative and $lambda=log abs(x)$.
 
 #lem([A bidiagonal kernel],key:"laurent-kernel")[
@@ -66,7 +66,7 @@ The bottom summand $Z(-R)$ equals $W$, so this map is onto. Throughout the chapt
 
 #cor([A restricted Laurent row],key:"laurent-restriction")[
   For a subspace $U$ of rank $u$,
-  $ -R u lambda-log 3 <= e_x(U;Z,R)
+  $ -R u lambda-log 3 <= e_x (U;Z,R)
        <= R u lambda+log(2R+2). $
 ]
 
@@ -77,13 +77,13 @@ The bottom summand $Z(-R)$ equals $W$, so this map is onto. Throughout the chapt
 == The real contribution <sec-arch-term>
 
 For another integral flag $Y$ with weights in $[-R',R']$ set
-$ arch_x(Y,Z;R',R)=sum_(i=1-R')^(R')
-    (e_x(Y(i);Z,R)-r(Y(i)) mu_Z lambda). $
+$ arch_x (Y,Z;R',R)=sum_(i=1-R')^(R')
+    (e_x (Y(i);Z,R)-r(Y(i)) mu_Z lambda). $
 We keep the radii in the notation. Increasing $R'$ by one contributes the bounded discrepancy of #xr("laurent-mean"), since the new cuts are full and zero. In an application the radii will be fixed by the corresponding section spaces.
 
 #ex([A direction of largest weight])[
   Give $U$ of rank $u$ weight one and the quotient weight zero. Use $R=1$, so $S(Z,1)=W ⊕ W ⊕ U$. The row has coefficients $x^(-1),1,x$. A target in $U$ is attained through the largest coefficient. Apply the same argument to inclusion at the top to get
-  $ u lambda-log 3 <= e_x(U;Z,1)<=u lambda+log 4. $
+  $ u lambda-log 3 <= e_x (U;Z,1)<=u lambda+log 4. $
   Since $mu_Z=u$, subtracting the mean term leaves $u(1-u)lambda$ up to a bounded error. For $Y=Z$ and $R'=1$ the other cut is full, so this is also the leading term of the real contribution. The coefficient is the variance of the two weights.
 ]
 
@@ -95,6 +95,6 @@ We keep the radii in the notation. Increasing $R'$ by one contributes the bounde
 ]
 
 #exercise([A crude uniform estimate])[
-  Use #xr("laurent-restriction") to bound $abs(arch_x(Y,Z;R',R))$ by $4R R' lambda+2R' log(2R+3)$.
+  Use #xr("laurent-restriction") to bound $abs(arch_x (Y,Z;R',R))$ by $4R R' lambda+2R' log(2R+3)$.
 ]
 ]

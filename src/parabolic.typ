@@ -18,9 +18,9 @@ Let $B$ be a test subbundle of the trivial bundle. Intersect the meromorphic sub
 
 #prop([The induced parabolic degree],key:"parabolic-degree")[
   For the ordinary construction the local term is
-  $ l_P(B,Z)=l_P(B,floor(Z))+integral_0^1
+  $ l_P (B,Z)=l_P (B,floor(Z))+integral_0^1
      r(overline(N)_0 sect U(u)) dif u. $
-  Thus $Delta_Z(B)$ on an actual test subbundle, interpreted as the test $1_B$, is the degree of its induced modification plus the usual weighted contribution of the induced flags, in normalized rank.
+  Thus $Delta_Z (B)$ on an actual test subbundle, interpreted as the test $1_B$, is the degree of its induced modification plus the usual weighted contribution of the induced flags, in normalized rank.
 ]
 
 #proof[

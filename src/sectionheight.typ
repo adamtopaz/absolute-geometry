@@ -8,9 +8,9 @@
 
 == The integral equations <sec-section-height>
 
-Return to the frames and local conditions of #xr("flag-bundle"). We work over $QQ$, take $g_v in SL_2(ZZ)$ with entries of absolute value at most $H>=1$ and assume that all the input cuts are finite rational questions. Use the notation
+Return to the frames and local conditions of #xr("flag-bundle"). We work over $QQ$, take $g_v in SL_2 (ZZ)$ with entries of absolute value at most $H>=1$ and assume that all the input cuts are finite rational questions. Use the notation
 $ m=sum_v R_v, quad mu=sum_v av(Z_v), quad
-  budget_nu=sum_v D_nu(Z_v), quad budget=sum_v D(Z_v). $
+  budget_nu=sum_v D_nu (Z_v), quad budget=sum_v D(Z_v). $
 Here $D=D_emptyset$ is the integral of the unmodified height. In particular $budget>=0$. When $m=0$ all flags have weight zero and every output flag has weight zero. Terms of the form $m^2 log(2H m)$ are then understood to vanish.
 
 For $e>=1$ consider the integral matrix on a specified subspace
@@ -20,16 +20,16 @@ Recall from #xr("sections-jets") that $L$ lists all the allowed jet coefficients
 
 #thm([Height of a space of sections],key:"section-height")[
   For every modification $nu$,
-  $ h_nu(A_e)+h_nu(J_e)+I^nu(G_e)
+  $ h_nu (A_e)+h_nu (J_e)+I^nu (G_e)
      <= budget_nu+2m ((e-1) log(2H)+log(e+2)). $
   For $e>=2m$ the middle term vanishes. In the original model, for $1<=e<=2m+1$,
   $ h(A_e)+I(G_e) <= budget+10m^2 log(2H m). $
 ]
 
 #proof[
-  The enumeration of the jet coefficients gives $h_nu(L)=budget_nu$. Indeed the cuts for mark $v$ run through the integers from $1-R_v$ to $R_v$, each accounting for an interval of length one. As $h_nu(W^e)=0$ this also gives the height of $S_e$.
+  The enumeration of the jet coefficients gives $h_nu (L)=budget_nu$. Indeed the cuts for mark $v$ run through the integers from $1-R_v$ to $R_v$, each accounting for an interval of length one. As $h_nu (W^e)=0$ this also gives the height of $S_e$.
 
-  The kernel of $G_e$ is the graph of $T_e$ on $A_e$. Projection onto the first factor has nonpositive discrepancy and nonnegative modified index. Thus the kernel height is at least $h_nu(A_e)$. By #xr("sec-p1-matrix") each output row has absolute sum at most $e(2H)^(e-1)+1$. Use #xr("error-chain") and the row bound of #xr("sec-map-error") with scale $(2H)^(e-1)$ and image rank at most $2m$.
+  The kernel of $G_e$ is the graph of $T_e$ on $A_e$. Projection onto the first factor has nonpositive discrepancy and nonnegative modified index. Thus the kernel height is at least $h_nu (A_e)$. By #xr("sec-p1-matrix") each output row has absolute sum at most $e(2H)^(e-1)+1$. Use #xr("error-chain") and the row bound of #xr("sec-map-error") with scale $(2H)^(e-1)$ and image rank at most $2m$.
 
   When $e>=2m$, #xr("ranked-rr") gives $J_e=W^(2m)$. For arbitrary $e$ in the original model we can drop $h(J_e)>=0$. If $m>=1$ and $e<=2m+1$ use $e-1<=2m$ and $e+2<=2m+3<=(2m)^3$. For $m=0$ the section space is full.
 ]
@@ -41,13 +41,13 @@ In particular for $e>=max(2m,1)$ the modified height of $A_e$ is bounded by $bud
 Call a prime *good for the marked line* if the marks remain distinct in the residue field. This means that each pair of first rows of the frames has determinant a unit at this prime. The frames themselves remain invertible at every prime. Goodness puts no constraint on incidences between the subspaces of the various flags.
 
 At a good $p$ use primes on the symbols $A'_e,h'_e,q'_e,Y'$, and so on, for the construction with the reduced frames and $Z'_v=modp_p Z_v$ in the residue geometry. The coefficient field can be taken to be $Fbar_p$. The radii stay fixed. Reduction of a single flag preserves all its ranks, hence $mu'=mu$. Define
-$ Delta_e(p)=h'_e-h_e, quad
-  delta_p=sum_(e=1)^(2m) Delta_e(p). $
+$ Delta_e (p)=h'_e-h_e, quad
+  delta_p=sum_(e=1)^(2m) Delta_e (p). $
 Set $delta_p=0$ at the other primes.
 
 #lem([Excess sections],key:"extra-sections")[
   At a good prime, $modp_p A_e subset.eq A'_e$ and
-  $ 0 <= Delta_e(p) <= I_p(G_e) quad (e>=1). $
+  $ 0 <= Delta_e (p) <= I_p (G_e) quad (e>=1). $
   The excess is zero at $e=0$ and at $e>=2m$.
 ]
 
@@ -93,7 +93,7 @@ We record a useful way of turning intersections into a metric estimate.
 ]
 
 #proof[
-  The point $P$ is unmarked as well. Evaluate $modp_p A_e$ at $P'$. The image lies in both $modp_p U_e(P)$ and $U'_e(P')$ by specialization and the inclusion of #xr("extra-sections"). The kernel lies in the kernel on $A'_e$, of rank $h'_(e-1)$ by #xr("successive-eval"). Thus the intersection has rank at least
+  The point $P$ is unmarked as well. Evaluate $modp_p A_e$ at $P'$. The image lies in both $modp_p U_e (P)$ and $U'_e (P')$ by specialization and the inclusion of #xr("extra-sections"). The kernel lies in the kernel on $A'_e$, of rank $h'_(e-1)$ by #xr("successive-eval"). Thus the intersection has rank at least
   $ h_e-h'_(e-1)=q_e-Delta_(e-1)(p). $
   Use #xr("flag-loss") at $i=m+1-e$. The two endpoint defects vanish.
 ]

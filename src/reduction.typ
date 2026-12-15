@@ -95,7 +95,7 @@ The summability assertion for a fixed finite expression has a genuine boundary. 
   $ S=⋁_(i>=1) binom(1,p_i) U_i, quad H=mat(0,1), quad
       T_i=⋁_(j!=i) U_j. $
   These joins are limits of finite sums by #xr("lattice-complete"). We have $H S=T_i+U_i$. By independence on the disjoint blocks and passage to the limit,
-  $ r_QQ (H S)-r_QQ (T_i)=a_i(1-r_QQ (T_i))>=3a_i slash 4, $
+  $ r_QQ (H S)-r_QQ (T_i)=a_i (1-r_QQ (T_i))>=3a_i slash 4, $
   since $sum_i a_i=1 slash 4$.
 
   The rational row $(-p_i,1)$ takes $S$ into $T_i$. Indeed it kills the $i$th generator and takes each other one into its corresponding $U_j$. Applying #xr("comparison-cuts") and #xr("specialization") gives at $p_i$

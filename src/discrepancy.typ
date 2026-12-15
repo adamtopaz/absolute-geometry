@@ -9,15 +9,15 @@
 == Subspaces in a modified model <sec-model-arity>
 
 Use the comparison data of #xr("comparison-data") and the height of #xr("global-height"). All rational subspaces in this part are finite questions. For a modification $nu$ as in #xr("modification") write $N_p$ for the local point, using $O$ off its finite support. On $m$ coordinates use the direct sum of $m$ copies. For $S subset.eq W^m$ set
-$ e_p (S)=ell_(P_p(S))(N_p^(⊕ m)), quad
+$ e_p (S)=ell_(P_p (S))(N_p^(⊕ m)), quad
     h_nu (S)=h(S)-sum_p e_p (S) log p. $
-The direct sum has finite second moment by the direct sum of the relative weight laws. Its degree is zero. Hence $h_nu(W^m)=0$, and $h_nu$ is additive on direct sums. In arity one $h_nu(S)=-ardeg_nu(S)$. Write
-$ D_nu (X)=integral_RR h_nu(X(s)) dif s=-F_nu(X). $
+The direct sum has finite second moment by the direct sum of the relative weight laws. Its degree is zero. Hence $h_nu (W^m)=0$, and $h_nu$ is additive on direct sums. In arity one $h_nu (S)=-ardeg_nu (S)$. Write
+$ D_nu (X)=integral_RR h_nu (X(s)) dif s=-F_nu (X). $
 In contrast with the original height, a modified height can be negative.
 
 #defn([Modified index],key:"new-index")[
   For a rational matrix $g$ put $K=S sect kerop g$ and $T=g S$. Define
-  $ I_p^nu (g,S)&=I_p (g,S)-e_p(S)+e_p(K)+e_p(T), \
+  $ I_p^nu (g,S)&=I_p (g,S)-e_p (S)+e_p (K)+e_p (T), \
     I^nu (g,S)&=sum_p I_p^nu (g,S) log p. $
 ]
 
@@ -27,12 +27,12 @@ In contrast with the original height, a modified height can be negative.
 
 #proof[
   First assume $N=N_p$ bounded between $O_(-M)$ and $O_M$. For each subspace $S$ use the profiles
-  $ L_S=N^(⊕ m) sect P_p(S)[M], quad B_S=P_p(S)[-M]. $
-  Then $B_S<=L_S$ and $rel(L_S,B_S)=e_p(S)+M r(S)$. For integral $g$, $g L_S<=L_T$ because $N$ is a module, and $g B_S<=B_T$. The profile kernel in each case is the corresponding profile on $K$. Splitting the length along $g$ gives
-  $ rel(g L_S,g B_S)=e_p(S)-e_p(K)+M r(T). $
+  $ L_S=N^(⊕ m) sect P_p (S)[M], quad B_S=P_p (S)[-M]. $
+  Then $B_S<=L_S$ and $rel(L_S,B_S)=e_p (S)+M r(S)$. For integral $g$, $g L_S<=L_T$ because $N$ is a module, and $g B_S<=B_T$. The profile kernel in each case is the corresponding profile on $K$. Splitting the length along $g$ gives
+  $ rel(g L_S,g B_S)=e_p (S)-e_p (K)+M r(T). $
   On the other hand the length of $L_T$ over $g B_S$ is
-  $ e_p(T)+M r(T)+I_p(g,S). $
-  Subtraction gives $I_p^nu(g,S)=rel(L_T,g L_S)>=0$. For matrices integral at $p$ one may also clear any denominator prime to $p$, since multiplication by a unit preserves the profiles. For general $N$ pass from its bounded clippings to the limit by #xr("sec-sub-deg"). The clippings need not have degree zero for the local computation.
+  $ e_p (T)+M r(T)+I_p (g,S). $
+  Subtraction gives $I_p^nu (g,S)=rel(L_T,g L_S)>=0$. For matrices integral at $p$ one may also clear any denominator prime to $p$, since multiplication by a unit preserves the profiles. For general $N$ pass from its bounded clippings to the limit by #xr("sec-sub-deg"). The clippings need not have degree zero for the local computation.
 
   Substitute the definition into the chain rule. The extra terms cancel, using $g(S sect kerop(f g))=g S sect kerop f$. The global sums converge by #xr("sec-rational-index") and finite support.
 ]
@@ -48,7 +48,7 @@ Thus an integral matrix invertible over $ZZ$ has zero modified index on any subs
 
 #prop([Cancellation and composition],key:"error-chain")[
   For every modification $nu$ and all compatible $f,g$,
-  $ err(g,S)&=h_nu(K)+h_nu(g S)-h_nu(S)+I^nu(g,S), \
+  $ err(g,S)&=h_nu (K)+h_nu (g S)-h_nu (S)+I^nu (g,S), \
     err(g,S)+err(f,g S)&=err(f g,S)+err(g,S sect kerop(f g)). $
   The discrepancy is additive for direct sums of maps on direct sums of subspaces. For nonzero $c in QQ$,
   $ err(c g,S)=err(g,S)+r(g S)log abs(c). $
@@ -68,7 +68,7 @@ For example if the $m$ input coefficients in each row have absolute value at mos
   Suppose $g$ has a rational left inverse $f$ with $m$ output coordinates and absolute row sums at most $A slash H$, for $H>0$. Then
   $ err(g,S)>= r(S)log H-m log(1+A). $
   In particular if $g$ is split integral,
-  $ h_nu(g S)>= h_nu(S)+r(S)log H-m log(1+A). $
+  $ h_nu (g S)>= h_nu (S)+r(S)log H-m log(1+A). $
 ]
 
 #proof[
@@ -77,7 +77,7 @@ For example if the $m$ input coefficients in each row have absolute value at mos
 
 #ex([Multiplication by a vanishing form],key:"primitive-multiply")[
   Let $P=(a:b)$ with coprime integer coordinates, $H=max(abs(a),abs(b))$, and take multiplication by $ell_P=b X-a Y$ on forms of degree less than $m$ in the affine chart. Project away one of the two extreme coefficients so that the resulting triangular matrix has diagonal of absolute value $H$. The other diagonal has entries of absolute value at most $H$. The geometric series for the inverse of this triangular matrix has entries of absolute value at most $1 slash H$, giving a rational left inverse with row sums at most $m slash H$. As the multiplication is split integral,
-  $ h_nu(ell_P S)>=h_nu(S)+r(S)log H-m log(1+m). $
+  $ h_nu (ell_P S)>=h_nu (S)+r(S)log H-m log(1+m). $
   The loss depends on the number of coefficients while the coefficient of $log H$ is exactly the rank.
 ]
 

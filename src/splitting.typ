@@ -6,7 +6,7 @@
 
 == Free generators <sec-free-sections>
 
-Continue with $A_e=H^0(C,E(e-m-1))$, in numerator coordinates, and $A_0=0$. Fix an unmarked point $o$ and set $U_j=U_j(o)$. For $1<=j<=2m+1$ choose a complement $V_j$ of $U_(j-1)$ in $U_j$ as ordinary vector spaces. Choose a linear lift
+Continue with $A_e=H^0 (C,E(e-m-1))$, in numerator coordinates, and $A_0=0$. Fix an unmarked point $o$ and set $U_j=U_j (o)$. For $1<=j<=2m+1$ choose a complement $V_j$ of $U_(j-1)$ in $U_j$ as ordinary vector spaces. Choose a linear lift
 $ sigma_j:V_j arrow.r A_j, quad ev_o sigma_j (v)=v. $
 Here we have fixed a representative of $o$. By #xr("successive-eval") the direct sum of the $V_j$ is $V$.
 

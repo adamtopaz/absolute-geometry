@@ -184,7 +184,7 @@ Again a finitely generated ideal suffices. The following formula displays the en
 ]
 
 #proof[
-  Among multiples of $p$ the minimum valuation of $a^i(a^h-1)$ is $i$, attained at $a=p$. For a unit and odd $p$ with $p-1$ not dividing $h$, choose a generator modulo $p$. Otherwise $a^(p-1) equiv 1 mod p$, and raising a number of the form $1+p^k u$ with $p$ not dividing $u$ and $k>=1$ to the $p$-th power raises the valuation of the difference from one by exactly one. Raising to an exponent prime to $p$ preserves it. Both statements follow by binomial expansion. Thus every unit contributes at least $1+v_p (h)$, and $a=1+p$ attains it.
+  Among multiples of $p$ the minimum valuation of $a^i (a^h-1)$ is $i$, attained at $a=p$. For a unit and odd $p$ with $p-1$ not dividing $h$, choose a generator modulo $p$. Otherwise $a^(p-1) equiv 1 mod p$, and raising a number of the form $1+p^k u$ with $p$ not dividing $u$ and $k>=1$ to the $p$-th power raises the valuation of the difference from one by exactly one. Raising to an exponent prime to $p$ preserves it. Both statements follow by binomial expansion. Thus every unit contributes at least $1+v_p (h)$, and $a=1+p$ attains it.
 
   For $p=2$ every odd $a$ has $a^2 equiv 1 mod 8$ and $a=3$ attains valuation three for $a^2-1$. Each further squaring adds one since $u+1$ has valuation one when $u equiv 1 mod 4$. Odd powers preserve the valuation. When $h$ is odd the test $a=3$ already gives the minimum one.
 ]

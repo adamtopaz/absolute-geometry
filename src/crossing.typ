@@ -8,7 +8,7 @@
 == Jets in the completion <sec-limit-jets>
 
 Work on the ordinary line, in any characteristic. Keep $k>=2$, $d=k-2$ and let $P$ be an unmarked point. Take arbitrary square-integrable local inputs $Z$ and write $H=H(Z)$, $Y=H_P$. For every $U in cal(M)$ the subspace $J_(P,n)(U)$ is well defined by continuation from saturated systems. Indeed #xr("degree-loss") gives
-$ rho(J_(P,n)(B),J_(P,n)(B'))<=n rho_gen([B],[B']). $
+$ rho(J_(P,n)(B),J_(P,n)(B'))<=n rho_gen ([B],[B']). $
 The map preserves order and multiplies rank by $n$. The identities for truncating jets and dividing jets with zero leading coefficients persist by continuity of the finite linear operations.
 
 #thm([Transversality on the ordinary line],key:"real-crossing")[
@@ -38,7 +38,7 @@ using just $T$ in smaller indices. For $j=1$ these constructions give the kernel
 
 #proof[
   Write $B=K_(j-1)$, $N=K_j$ and $U=U_j$. Assume the assertion about saturation and finiteness already holds for $B$. For any linear form $l$ the product rule in the affine chart is
-  $ D_j(l s)=l D_j s+f l' D_(j-1) s. $
+  $ D_j (l s)=l D_j s+f l' D_(j-1) s. $
   If $s in B_e$, the second term belongs to $T_(e+1+j d)$. This uses $A<=T$ at $j=1$ and the preceding kernel condition otherwise. The factor $f l'$ is read as a form of degree $d+1$. Thus $N$ is stable under multiplication, and division by a nonzero $l$ follows by the saturation of $B$ and $T$. The displayed sums defining $U$ are stable before taking their saturation.
 
   At each index we have
@@ -54,21 +54,21 @@ using just $T$ in smaller indices. For $j=1$ these constructions give the kernel
   In particular both costs are finite.
 
   For integral local inputs, intersect the four spaces at their respective indices with the section spaces of the modification $E$. By #xr("hasse-orders") the same rank inequality holds,
-  $ &r(N_e sect A_e(E))+r(U_(e+j d) sect A_(e+j d)(E)) \
-    &quad >= r(B_e sect A_e(E))+r(T_(e+j d) sect A_(e+j d)(E)). $
-  Here $A_i(E)$ denotes the numerator space of the bundle, distinct from the test system $A$. Indeed the kernel on the right is precisely the first intersection on the left, and the image modulo the second summand on the right lies in the corresponding quotient on the left. Use the asymptotic formula from the proof of #xr("system-support") and cancel the linear terms. The extra index $j d$ contributes $j d(r_U-r_T)$. This proves the required inequality for integral inputs. Apply the rounding formula of #xr("rounded-jet") and then continuity in the local inputs for the general assertion.
+  $ &r(N_e sect A_e (E))+r(U_(e+j d) sect A_(e+j d)(E)) \
+    &quad >= r(B_e sect A_e (E))+r(T_(e+j d) sect A_(e+j d)(E)). $
+  Here $A_i (E)$ denotes the numerator space of the bundle, distinct from the test system $A$. Indeed the kernel on the right is precisely the first intersection on the left, and the image modulo the second summand on the right lies in the corresponding quotient on the left. Use the asymptotic formula from the proof of #xr("system-support") and cancel the linear terms. The extra index $j d$ contributes $j d(r_U-r_T)$. This proves the required inequality for integral inputs. Apply the rounding formula of #xr("rounded-jet") and then continuity in the local inputs for the general assertion.
 ]
 
 == A gap cannot be crossed <sec-gap-crossing>
 
 For any moving subspace $U$, define a finite measure $mu_U$ by the mass of the $H$-weights on $U$. Thus
 $ mu_U ([s,infinity))=r(U sect H(s)), quad
-  I(U)=integral x dif mu_U(x)=⟨1_U,H⟩_gen. $
+  I(U)=integral x dif mu_U (x)=⟨1_U,H⟩_gen. $
 If $U<=V$ then $mu_U<=mu_V$ as measures. To see this, on any interval $[s,t)$ the mass is the rank of an intersection modulo its intersection with $H(t)$, which embeds in the corresponding quotient for $V$. The same follows from the two-chain grid of $U<=V$ against the cuts of $H$.
 
 Call a threshold $alpha$ regular for the present proof if
 $ overline(b)(H(alpha))<infinity, quad
-   Delta_Z(1_(H(alpha)))=I(H(alpha)). $
+   Delta_Z (1_(H(alpha)))=I(H(alpha)). $
 
 #lem([Almost all cuts support the maximum],key:"regular-support")[
   Almost every threshold is regular. For regular $alpha>beta$ there exist nested systems $A<=T$ along a sequence with $[A] arrow.r H(alpha)$, $[T] arrow.r H(beta)$ and
@@ -77,8 +77,8 @@ $ overline(b)(H(alpha))<infinity, quad
 ]
 
 #proof[
-  Each local term on a filtration is the integral of its values on cuts with the constant subtraction at negative thresholds. Here is a justification at the completion. On bounded intervals of thresholds the assertion follows by approximation, #xr("single-cut") and the bound $abs(l_P(U,Z))<=norm(Z)$ for any subspace. Equivalently, clip a test to $[-R,R]$ first, approximate by finite chains in this interval and use dominated convergence. The integrated cost on the interval is the defining integral. For the pairing $I$ use the same argument with the pair law. Thus the integral on $[-R,R]$ of the nonnegative gap
-  $ I(H(s))-Delta_Z(1_(H(s))) $
+  Each local term on a filtration is the integral of its values on cuts with the constant subtraction at negative thresholds. Here is a justification at the completion. On bounded intervals of thresholds the assertion follows by approximation, #xr("single-cut") and the bound $abs(l_P (U,Z))<=norm(Z)$ for any subspace. Equivalently, clip a test to $[-R,R]$ first, approximate by finite chains in this interval and use dominated convergence. The integrated cost on the interval is the defining integral. For the pairing $I$ use the same argument with the pair law. Thus the integral on $[-R,R]$ of the nonnegative gap
+  $ I(H(s))-Delta_Z (1_(H(s))) $
   equals the pairing of the clipped filtration with $H$ minus its degree. The constant subtractions agree since $av(H)=sum_v av(Z_v)$. As $R$ increases these integrals tend to zero by continuity of the local terms, convergence of the costs and #xr("real-solution"). Therefore the gap vanishes almost everywhere. The cost is finite almost everywhere since its integral is finite.
 
   Approximate the indicated cuts by two systems with costs tending to their relaxed values. Replace the systems by their meet and join. They are now nested, their families still approach the prescribed cuts, and the sum of their costs did not increase. Lower semicontinuity forces each cost to tend to its respective limit. The assertions on $e$ follow by continuity of the pairings and local terms.
@@ -88,7 +88,7 @@ $ overline(b)(H(alpha))<infinity, quad
   Fix a positive integer $j$ and regular thresholds $alpha,beta$ with $alpha-beta>j d$. Take the sequence from #xr("regular-support"). For each pair construct the systems $K_i,U_i$ for $1<=i<=j$. Put
   $ eta= integral (alpha-x)_+ dif mu_([A])(x)
     +integral (x-beta)_+ dif (mu_W-mu_([T]))(x), $
-  with $W$ here denoting the full moving family. Then $eta$ tends to zero. Indeed the mass of the first measure below $alpha$ is at most $rho_gen([A],H(alpha))$. The mass of the second above $beta$ is at most $rho_gen([T],H(beta))$. Apply Cauchy–Schwarz using the fixed second moment of $H$.
+  with $W$ here denoting the full moving family. Then $eta$ tends to zero. Indeed the mass of the first measure below $alpha$ is at most $rho_gen ([A],H(alpha))$. The mass of the second above $beta$ is at most $rho_gen ([T],H(beta))$. Apply Cauchy–Schwarz using the fixed second moment of $H$.
 
   By nesting, the measure lost from $K_(i-1)$ to $K_i$ is bounded by $mu_([A])$. The measure gained from $T$ to $U_i$ is bounded by $mu_W-mu_([T])$. Each has mass $tau_i$. Consequently
   $ I([K_(i-1)])-I([K_i])-I([U_i])+I([T])

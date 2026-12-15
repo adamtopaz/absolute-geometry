@@ -8,25 +8,25 @@
 == Existence, uniqueness and the error <sec-moving-solution>
 
 Fix distinct $K$-points $P_v$ and local filtrations $Z=(Z_v)_v$ in $Filt(W)$. Use either set of levels of #xr("level-convention"). On the complete metric cone of #xr("sec-cost-approx") put
-$ Phi_Z(F)=Delta_Z(F)-1/2 norm(F)^2. $
+$ Phi_Z (F)=Delta_Z (F)-1/2 norm(F)^2. $
 
 #thm([The solution of the marked problem],key:"real-solution")[
   There is a unique maximizer $H(Z)$ of $Phi_Z$. Writing $H=H(Z)$, it is characterized by
   $ Delta_Z (H)=norm(H)^2, quad
     Delta_Z (F)<=⟨F,H⟩_gen quad "for every" F. $
   The maximum is $norm(H)^2 slash 2$ and
-  $ Phi_Z(H)-Phi_Z(F)>=1/2 d_gen(H,F)^2. $
+  $ Phi_Z (H)-Phi_Z (F)>=1/2 d_gen (H,F)^2. $
 ]
 
 #proof[
-  Put $a=sum_v norm(Z_v)$. By #xr("sec-complete-functional") we have $Phi_Z(F)<=a norm(F)-norm(F)^2 slash 2$, and $Phi_Z(0)=0$. Thus the supremum $M$ is finite. For the midpoint $U$ of two tests $F,G$ of finite cost, concavity of $Delta_Z$ and the squared norm identity yield
-  $ M>=Phi_Z(U)>=frac(Phi_Z(F)+Phi_Z(G),2)+frac(d_gen(F,G)^2,8). $
+  Put $a=sum_v norm(Z_v)$. By #xr("sec-complete-functional") we have $Phi_Z (F)<=a norm(F)-norm(F)^2 slash 2$, and $Phi_Z (0)=0$. Thus the supremum $M$ is finite. For the midpoint $U$ of two tests $F,G$ of finite cost, concavity of $Delta_Z$ and the squared norm identity yield
+  $ M>=Phi_Z (U)>=frac(Phi_Z (F)+Phi_Z (G),2)+frac(d_gen (F,G)^2,8). $
   Consequently every maximizing sequence is Cauchy. Completeness and upper semicontinuity give a maximizer, unique by the same inequality.
 
-  Compare $H$ with $s H$ for $s>0$. Differentiating the quadratic $s Delta_Z(H)-s^2 norm(H)^2 slash 2$ at one proves the equality. Now take the point $H_t$ at time $t$ on the geodesic from $H$ to $F$. Concavity and the exact norm formula give
-  $ Phi_Z(H_t)>= (1-t)Phi_Z(H)+t Phi_Z(F)
-          +1/2 t(1-t)d_gen(H,F)^2. $
-  Bound the left side by $Phi_Z(H)$, divide by $t>0$ and let $t$ decrease to zero. This proves the error estimate. Expanding the squares gives the supporting inequality. Conversely these two supporting conditions give back the error estimate, and so characterize the maximizer.
+  Compare $H$ with $s H$ for $s>0$. Differentiating the quadratic $s Delta_Z (H)-s^2 norm(H)^2 slash 2$ at one proves the equality. Now take the point $H_t$ at time $t$ on the geodesic from $H$ to $F$. Concavity and the exact norm formula give
+  $ Phi_Z (H_t)>= (1-t)Phi_Z (H)+t Phi_Z (F)
+          +1/2 t(1-t)d_gen (H,F)^2. $
+  Bound the left side by $Phi_Z (H)$, divide by $t>0$ and let $t$ decrease to zero. This proves the error estimate. Expanding the squares gives the supporting inequality. Conversely these two supporting conditions give back the error estimate, and so characterize the maximizer.
 ]
 
 The sign of the quadratic term gives a useful criterion for convergence. To identify an approximating sequence with the required solution it suffices to compute its limiting functional value and an upper bound for the supremum agreeing with that value. Neither compactness nor the extraction of a subsequence of the test objects is necessary.
@@ -42,10 +42,10 @@ The sign of the quadratic term gives a useful criterion for convergence. To iden
 ]
 
 #proof[
-  A constant family of filtrations with value $X$ costs zero, since each cut has a constant representative. Its local value at each mark is $⟨X,Z_v⟩$ by #xr("sec-jet-reward"), rounding and continuity. At level $q$ the normalization leaves this unchanged. Its generic pairing with $H$ is at most the pairing on every fiber by #xr("generic-distance") and approximation. Apply #xr("real-solution") to this family. The choices $X=1,-1$ prove the equality of means. The bound on motion follows from $Delta_Z(H)=norm(H)^2$ exactly as in #xr("motion-bound").
+  A constant family of filtrations with value $X$ costs zero, since each cut has a constant representative. Its local value at each mark is $⟨X,Z_v⟩$ by #xr("sec-jet-reward"), rounding and continuity. At level $q$ the normalization leaves this unchanged. Its generic pairing with $H$ is at most the pairing on every fiber by #xr("generic-distance") and approximation. Apply #xr("real-solution") to this family. The choices $X=1,-1$ prove the equality of means. The bound on motion follows from $Delta_Z (H)=norm(H)^2$ exactly as in #xr("motion-bound").
 
   Add the supporting inequalities for each system with the other solution as test, subtracting the two cross values from the two equalities at the respective solutions. The costs cancel, giving
-  $ d_gen(H,H')^2 <=sum_v (L^0_(P_v)(H,Z_v)-L^0_(P_v)(H',Z_v)
+  $ d_gen (H,H')^2 <=sum_v (L^0_(P_v)(H,Z_v)-L^0_(P_v)(H',Z_v)
        -L^0_(P_v)(H,Z'_v)+L^0_(P_v)(H',Z'_v)). $
   Apply the normalized mixed inequality of #xr("long-real") and divide if the distance is positive. Evaluation contracts this distance.
 ]
@@ -58,7 +58,7 @@ The sign of the quadratic term gives a useful criterion for convergence. To iden
 
 #proof[
   First take integral inputs. At any allowed level $q$, use the integral bundle for the lifted marks and $q Z_v$. The local terms and cost for a representative at this level are the ordinary ones for the lifted problem divided by $q$. By #xr("system-support") their difference is bounded by pairing with the lifted slope filtration divided by $q$. This last family is exactly the original $H_E$ by #xr("frobenius-modification"). Approximate any test of finite relaxed cost by #xr("cost-recovery"). Both the local terms and the costs converge, so
-  $ Delta_Z(F)<=⟨F,H_E⟩_gen. $
+  $ Delta_Z (F)<=⟨F,H_E⟩_gen. $
   Equality for $H_E$ follows from #xr("bundle-maximum") and #xr("cost-preserved"). The characterization proves the first assertion.
 
   For weights in $q^(-1) ZZ$ start at level $q$ with integral data $q Z_v$ and use only levels above it. These are cofinal. Normalizing its supporting inequality by $q$ gives the same conclusion, with the new slope weights divided by $q$. Equality for the divided family follows also by homogeneity in the test.
@@ -96,7 +96,7 @@ The operation with more marks is intrinsically a simultaneous problem. Even with
 
 #problems[
 #exercise([Translation at a mark])[
-  Show that increasing the weights of a single input by a real constant $c$ adds $c$ to all the output weights. Use the effect of simultaneous translation on $T_n(Z)$ to compute the change of the local functional, including for a noninteger translation.
+  Show that increasing the weights of a single input by a real constant $c$ adds $c$ to all the output weights. Use the effect of simultaneous translation on $T_n (Z)$ to compute the change of the local functional, including for a noninteger translation.
 ]
 
 #exercise([One mark and no marks])[

@@ -98,7 +98,7 @@ Both respect the boundary on their domains, including infinity as seen in recipr
   The local boundary compatible lifts form a torsor for $E$. With the order of the two opens just specified its class $epsilon_p in H^1 (X,E)$ is represented in the affine frame by
   $ h_p (x)=C_p (x,1-x)=sum_(k=1)^(p-1) frac(x^k,k). $
   The class is nonzero. In the residue pairing with the dual space
-  $ H^0(X,Omega_X^1 tensor F^* Lambda) iso H^0(X,ox_X (p-2)) $
+  $ H^0 (X,Omega_X^1 tensor F^* Lambda) iso H^0 (X,ox_X (p-2)) $
   its functional, up to the common sign convention for the trace, is
   $ g |-> -integral_0^1 g(x) dif x quad (ardeg g<=p-2). $
   The integral here means formal polynomial integration. All denominators are units modulo $p$.
@@ -115,7 +115,7 @@ Both respect the boundary on their domains, including infinity as seen in recipr
 
   Represent a dual section by
   $ g(x) dif x tensor frac(F^* dif x,x^p (1-x)^p). $
-  Regularity at infinity is exactly the displayed degree bound. Pairing the cocycle with this section gives a differential on the overlap. The residue at zero is well defined on its class, since a coboundary is a difference of forms regular away from just one point each, hence with zero residues. This gives the usual trace on $H^1(X,Omega_X^1)$ up to orientation. For $g=x^i$ the residue is the coefficient of $x^(p-1-i)$ in $h_p$, as $(1-x)^(-p)$ is one modulo $x^p$. This coefficient is $1 slash (p-1-i)=-1 slash (i+1)$ in $FF_p$, as required.
+  Regularity at infinity is exactly the displayed degree bound. Pairing the cocycle with this section gives a differential on the overlap. The residue at zero is well defined on its class, since a coboundary is a difference of forms regular away from just one point each, hence with zero residues. This gives the usual trace on $H^1 (X,Omega_X^1)$ up to orientation. For $g=x^i$ the residue is the coefficient of $x^(p-1-i)$ in $h_p$, as $(1-x)^(-p)$ is one modulo $x^p$. This coefficient is $1 slash (p-1-i)=-1 slash (i+1)$ in $FF_p$, as required.
 ]
 
 For example at $p=5$ the polynomial is $x+3x^2+2x^3+4x^4$. The defining formula for $C_p$ in #xr("defect-map") gives this cocycle before we take cohomology. Thus the entropy of a variable binary choice measures the failure of logarithmic Frobenius lifts to glue.
@@ -156,7 +156,7 @@ $ P_n (x)=sum_(j=0)^n binom(n,j)^2 x^j in FF_p [x]. $
 ]
 
 #proof[
-  The extension of $ox(n)$ by the maximal line splits since $H^1(ox(1))=0$. Splittings differ by $H^0(ox(1))$.
+  The extension of $ox(n)$ by the maximal line splits since $H^1 (ox(1))=0$. Splittings differ by $H^0 (ox(1))$.
 ]
 == A logarithmic Kodaira–Spencer isomorphism <sec-log-KS>
 
@@ -204,7 +204,7 @@ It is linear over functions because the term containing the differential of a fu
 
 The double cover of the pointed line ramified at its four sections is the elliptic curve
 $ E_x: y^2=t(t-1)(t-x)=f_x (t) $
-with the point at infinity. Here $x$ is any geometric point of $U$. The Hasse invariant in a chosen frame is the scalar of the Frobenius-semilinear map on $H^1(E_x,ox_(E_x))$.
+with the point at infinity. Here $x$ is any geometric point of $U$. The Hasse invariant in a chosen frame is the scalar of the Frobenius-semilinear map on $H^1 (E_x,ox_(E_x))$.
 
 #thm([From the entropy class to a trace],key:"legendre-trace")[
   In the frame given by the class of $y slash t$, the Hasse invariant is $(-1)^n P_n (x)$. For $x in U(FF_p)$ one has
@@ -214,7 +214,7 @@ with the point at infinity. Here $x$ is any geometric point of $U$. The Hasse in
 #proof[
   Cover the curve by the inverse images of the two affine coordinate charts in the $t$-line. Over the first, functions have the form $a(t)+y b(t)$. Over the other, they have the form $a(1 slash t)+(y slash t^2)b(1 slash t)$. The second equation follows by putting $z=1 slash t$, $w=y slash t^2$, so $w^2=z(1-z)(1-x z)$. In the Čech quotient of the overlap all Laurent monomials disappear except $y slash t$. Thus Frobenius takes the generator to the class of
   $ frac(y^p,t^p)=frac(y f_x (t)^n,t^p). $
-  The coefficient that survives is $[t^(p-1)] f_x (t)^n$. Expanding $(t-1)^n(t-x)^n$ at degree $n$ gives $(-1)^n P_n (x)$.
+  The coefficient that survives is $[t^(p-1)] f_x (t)^n$. Expanding $(t-1)^n (t-x)^n$ at degree $n$ gives $(-1)^n P_n (x)$.
 
   Over $FF_p$ the number of solutions for $y$ at a given $t$ is congruent to $1+f_x (t)^n$. The sum of a positive power of $t$ over the field is zero unless its exponent is divisible by $p-1$, in which case it is $-1$. The degree $3n$ is less than $2(p-1)$ and the constant term vanishes. Summing and including the point at infinity proves the trace formula.
 ]

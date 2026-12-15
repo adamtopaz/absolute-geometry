@@ -19,7 +19,7 @@ The construction works in all arities. For an ambient $W^a$ write $W^a[e]$ for t
   where the last map takes the first $n$ coefficients in a frame at $P$.
 ]
 
-Use powers of a linear form nonvanishing at $P$ for the local frames in all degrees. Both suprema are of increasing sequences. They are suprema in the complete ranked lattice. Test subbundles give these systems by $B_e=Gamma_e(B)$. Over a field with nonrational closed points the saturation condition here tests only the linear factors.
+Use powers of a linear form nonvanishing at $P$ for the local frames in all degrees. Both suprema are of increasing sequences. They are suprema in the complete ranked lattice. Test subbundles give these systems by $B_e=Gamma_e (B)$. Over a field with nonrational closed points the saturation condition here tests only the linear factors.
 
 #lem([Rank and degree],key:"system-degree")[
   The increments $s_e=r(B_e)-r(B_(e-1))$ increase to a number $r_B<=a$. Every fiber has rank $r_B$ and $r(J_(P,n)(B))=n r_B$. We have

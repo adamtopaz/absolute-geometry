@@ -22,22 +22,22 @@ using the cofinite filter on $C(K)$. Here the subscript $gen$ records a limit of
   Expand each weight as its minimum plus positive multiples of the indicators of its successive cuts. In the product the constant and single-indicator terms depend only on the individual laws. Each remaining term is a nonnegative multiple of a fiber intersection rank. Apply #xr("moving-excess") term by term. This also gives the formula for the distance. The triangle inequality passes to the limit. If the distance vanishes, the evaluations agree everywhere, so the subbundles agree as in #xr("bundle-maximum").
 ]
 
-For this chapter fix $P$ and a parameter as in #xr("sec-sat-jets"). Write $J_n(B)$ for $J_(P,n)(B)$ and $J_n F$ for the filtration by these jets. The ambient rank in $W^n$ is $n$. We use total masses in the pairing and squared norm on this space.
+For this chapter fix $P$ and a parameter as in #xr("sec-sat-jets"). Write $J_n (B)$ for $J_(P,n)(B)$ and $J_n F$ for the filtration by these jets. The ambient rank in $W^n$ is $n$. We use total masses in the pairing and squared norm on this space.
 
 #lem([Jets contract distance],key:"jet-contraction")[
   For every $n>=1$,
-  $ r(J_n(B) sect J_n(B'))>=n r_min, quad
+  $ r(J_n (B) sect J_n (B'))>=n r_min, quad
     d(J_n F,J_n G)<=sqrt(n) d_gen (F,G), $
   with $r_min$ as in #xr("moving-excess").
 ]
 
 #proof[
   Put $D_f=Gamma_f (B) sect Gamma_f (B')$. Evaluation at $f$ distinct points shows
-  $ r(Gamma_f(B)+Gamma_f(B'))<=f(r_B+r_(B')-r_min), $
+  $ r(Gamma_f (B)+Gamma_f (B'))<=f(r_B+r_(B')-r_min), $
   because each fiber sum has rank at most $r_B+r_(B')-r_min$. Thus
   $ r(D_f)>= f r_min-b(B)-b(B'). $
   For $f>=n$, restriction to length-$n$ jets has kernel $ell_P^n D_(f-n)$ by division. Its image lies in the intersection of the jet spaces. Iterating for $f=N n$ gives
-  $ N n r_min-b(B)-b(B')<=N r(J_n(B) sect J_n(B')). $
+  $ N n r_min-b(B)-b(B')<=N r(J_n (B) sect J_n (B')). $
   Divide by $N$ and let it increase. Each individual rank is multiplied by $n$ by #xr("fiber-jet-rank"). Expand the pairing as in #xr("generic-distance") to get the distance bound.
 ]
 
@@ -49,7 +49,7 @@ For an integer-weighted filtration $Z$ on $W$, define on the $n$ coefficients
 $ T_n (Z)= ⨁_(j=0)^(n-1) (Z+j). $
 In this chapter $T_n$ with a filtration argument denotes a direct sum of translated filtrations. The index $j$ compensates for order of vanishing. Thus on coordinate $j$ the cut at level $a$ is $Z(a-j)$.
 
-Write $l_P(B,Z)$ for the local contribution of #xr("sec-jet-reward") at $P$ with input $Z$. Write $L_P(F,Z)$ for its integral on the test filtration with the prescribed subtraction at negative levels.
+Write $l_P (B,Z)$ for the local contribution of #xr("sec-jet-reward") at $P$ with input $Z$. Write $L_P (F,Z)$ for its integral on the test filtration with the prescribed subtraction at negative levels.
 
 #thm([The local term as a limit],key:"jet-limit")[
   For any such $Z$,
@@ -59,14 +59,14 @@ Write $l_P(B,Z)$ for the local contribution of #xr("sec-jet-reward") at $P$ with
 
 #proof[
   First take $F=1_B$, the two-step filtration of weight one on $B$ and zero on the quotient. The numerator is the sum over integers $a$ of
-  $ r(J_n(B) sect T_n(Z)(a))-r(J_n(B) sect T_n(0)(a)). $
+  $ r(J_n (B) sect T_n (Z)(a))-r(J_n (B) sect T_n (0)(a)). $
   Indeed, for an integer weight $x$, summing $1_(x>=a)-1_(0>=a)$ over $a$ gives $x$. Apply this inside the respective pair laws.
 
   Choose $R$ bounding the absolute weights of $Z$, and $n>=2R$. For $R<=a<=n-R$ the coefficient conditions of the first cut are as follows. The first $a-R$ coefficients vanish. On the next $2R$ positions the conditions are $Z(R),Z(R-1),...,Z(1-R)$. The remaining $n-a-R$ coefficients are free.
 
   A jet of $B$ with its first $a-R$ coefficients zero is obtained by multiplying a shorter jet of $B$ by $t^(a-R)$. This follows from the subbundle condition, or by using a local splitting. Restriction of that shorter jet to its first $2R$ coefficients is onto $J_(2R)(B)$ and has kernel of rank $(n-a-R)r_B$. Thus the first rank equals
   $ (n-a-R)r_B+r(J_(2R)(B) sect L), $
-  with $L=⨁_(j=0)^(2R-1) Z(R-j)$. The second rank is $(n-a)r_B$. The difference is exactly $l_P(B,Z)$.
+  with $L=⨁_(j=0)^(2R-1) Z(R-j)$. The second rank is $(n-a)r_B$. The difference is exactly $l_P (B,Z)$.
 
   Outside the central range at most $4R+2$ terms can be nonzero. Each has absolute value at most $2R$, since the two conditions agree except in at most $2R$ coefficient positions and intersection contracts directed rank differences. Division by $n$ proves the formula for $1_B$.
 

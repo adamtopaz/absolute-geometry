@@ -89,7 +89,7 @@ The next bound uses a Gaussian sum over the *indices of the lists*. No assumptio
   $ &sum_(k>=0) 2^(-k)(5 slash 2+k log 2)
     +sum_(k>=1) 2^(-k)(2+2 k log 2) \
    &quad =7+6 log 2. $
-  Let $l$ tend to infinity as in #xr("height-merge"), and then decrease $S'$ to $S$. All three height terms and the contact are unchanged by the initial translations. Since $6(7+6 log 2)<67$, this proves the estimate. Taking $a,b$ to be the two means and using the triangle inequality in $L^2(mu_(X Y))$ proves the last statement.
+  Let $l$ tend to infinity as in #xr("height-merge"), and then decrease $S'$ to $S$. All three height terms and the contact are unchanged by the initial translations. Since $6(7+6 log 2)<67$, this proves the estimate. Taking $a,b$ to be the two means and using the triangle inequality in $L^2 (mu_(X Y))$ proves the last statement.
 ]
 
 #cor([An estimate along a geodesic],key:"height-interpolate")[

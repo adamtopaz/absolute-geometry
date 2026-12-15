@@ -28,10 +28,10 @@ $ D^circ dot E^circ
 
 == Negativity from sections <sec-weil-negativity>
 
-We recall only the cohomological facts needed for the argument. On a smooth projective curve, a line bundle of degree $a$ has Euler characteristic $a+1-g$ and has at most $max(0,a+1)$ independent sections. The second assertion follows by imposing successive vanishing at points until the degree is negative. On a smooth projective surface Serre duality gives $h^2(ox_S (D))=h^0(ox_S (K_S-D))$. We use $h^i$ for the dimension of cohomology.
+We recall only the cohomological facts needed for the argument. On a smooth projective curve, a line bundle of degree $a$ has Euler characteristic $a+1-g$ and has at most $max(0,a+1)$ independent sections. The second assertion follows by imposing successive vanishing at points until the degree is negative. On a smooth projective surface Serre duality gives $h^2 (ox_S (D))=h^0 (ox_S (K_S-D))$. We use $h^i$ for the dimension of cohomology.
 
 #lem([A uniform section bound],key:"fiber-section-bound")[
-  The dimension $h^0(ox_S (D))$ is bounded in terms of the two integers $a=D dot H$ and $b=D dot V$. One may take $max(0,a+1) max(0,b+1)$.
+  The dimension $h^0 (ox_S (D))$ is bounded in terms of the two integers $a=D dot H$ and $b=D dot V$. One may take $max(0,a+1) max(0,b+1)$.
 ]
 
 #proof[
@@ -43,7 +43,7 @@ We recall only the cohomological facts needed for the argument. On a smooth proj
 ]
 
 #proof[
-  First take an integral linear combination $D$ of graphs and fibers with both degrees zero. The previous lemma bounds $h^0(n D)$ independently of the integer $n$, and by duality bounds $h^2(n D)$ as well. In particular $chi(ox_S (n D))$ is bounded above.
+  First take an integral linear combination $D$ of graphs and fibers with both degrees zero. The previous lemma bounds $h^0 (n D)$ independently of the integer $n$, and by duality bounds $h^2 (n D)$ as well. In particular $chi(ox_S (n D))$ is bounded above.
 
   For completeness, its quadratic term can be obtained using only Riemann–Roch on curves. If $E$ is one of the smooth graph or fiber divisors and $A$ is any divisor on $S$, restriction gives
   $ chi(ox_S (A+E))-chi(ox_S (A))
@@ -88,7 +88,7 @@ The first equality with the product is unique factorization of divisors. The las
 #proof[
   By #xr("curve-RH-bound") there exist points over $FF_(q^n)$ for every sufficiently large $n$. Each gives an effective rational divisor of degree $n$ by summing over the $n$ Frobenius iterates with multiplicity. Subtracting two such divisors in consecutive degrees gives a rational divisor of degree one. Thus the rational divisor classes of every degree are in bijection by translation. There are finitely many of degree $g$ because each has an effective representative by Riemann–Roch. Denote their common number by $h$.
 
-  Put $A_m=0$ for $m<0$. For a divisor $D$ of degree $m$ the number of effective divisors in its class is $(q^(l(D))-1) slash (q-1)$ where $l(D)=dimm H^0(C,ox_C (D))$. Pair $D$ with $K_C-D$. Riemann–Roch gives $l(D)-l(K_C-D)=m+1-g$, so for every integer $m$
+  Put $A_m=0$ for $m<0$. For a divisor $D$ of degree $m$ the number of effective divisors in its class is $(q^(l(D))-1) slash (q-1)$ where $l(D)=dimm H^0 (C,ox_C (D))$. Pair $D$ with $K_C-D$. Riemann–Roch gives $l(D)-l(K_C-D)=m+1-g$, so for every integer $m$
   $ A_m = q^(m+1-g) A_(2g-2-m) + h frac(q^(m+1-g)-1,q-1). $
   Put $b_m=A_m-(q+1)A_(m-1)+q A_(m-2)$. The explicit last term of the recurrence is killed by this second difference. Substitution gives
   $ b_m = q^(m-g) b_(2g-m). $
