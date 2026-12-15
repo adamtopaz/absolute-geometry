@@ -44,6 +44,7 @@
 #include "inverse.typ"
 #include "grading.typ"
 #include "signed.typ"
+#include "compatibility.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
