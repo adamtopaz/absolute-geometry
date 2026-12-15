@@ -75,6 +75,7 @@
 #include "marked.typ"
 #include "evaluation.typ"
 #include "balance.typ"
+#include "nearby.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
