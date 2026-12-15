@@ -37,5 +37,6 @@
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
+#include "elimination.typ"
 #include "weil.typ"
 #include "critical.typ"
