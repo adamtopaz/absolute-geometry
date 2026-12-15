@@ -84,6 +84,7 @@
 #include "modular.typ"
 #include "moving.typ"
 #include "kernel.typ"
+#include "tangent.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
