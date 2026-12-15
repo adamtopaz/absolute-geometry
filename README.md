@@ -9,7 +9,10 @@ The PDF has a linked table of contents, cross-references and exercises. Click a 
 
 ## Status and sources
 
-This is a working research text written with AI assistance. Its proposed geometry and proofs are subject to revision. The book separates arguments given in the text, classical results and results quoted from the [Alpöge–Anonymous–Claude arithmetic source](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html). Source guides identify the relevant Lean files. [Andrew Sutherland’s verification report](https://math.mit.edu/~drew/alpoge-anon-claude/) concerns the published Lean statements. The mathematical exposition and its comparisons in this book have not been formally verified. In particular, the deduction concerning the critical line uses a finite arithmetic estimate identified in that chapter.
+This is a working research text written with AI assistance. Its proposed geometry and proofs are subject to revision. The book separates arguments given in the text, classical results and results quoted from the [Alpöge–Anonymous–Claude arithmetic source](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html). Source guides identify the relevant Lean files. [Andrew Sutherland’s verification report](https://math.mit.edu/~drew/alpoge-anon-claude/) concerns the published Lean statements. The mathematical exposition and its comparisons in this book have not been formally verified. Two applications show where the global inputs are used.
+
+- The [rational abc inequality](src/abc.typ) follows from a [global vanishing theorem on Witt jets](src/vanishing.typ). The book develops the [Kodaira–Spencer comparison](src/kodaira.typ), [limiting degree of the linear systems](src/counting.typ), [elimination](src/elimination.typ) and [two rounds of equations](src/certificate.typ) used in the deduction.
+- The [deduction concerning the critical line](src/critical.typ) uses a finite arithmetic estimate on prime sums. The [curve case](src/weil.typ) supplies a geometric comparison.
 
 The source archive is not required to read or build the book.
 
