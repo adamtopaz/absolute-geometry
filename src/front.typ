@@ -176,6 +176,9 @@ This is a working edition. The comparison with the arithmetic archive is a mathe
 #route([Local and global degrees])[
   Read #xr("ch-volumes") through #xr("ch-reduction") for degrees, integral models and recovery from reductions. #xr("ch-rays") and #xr("ch-contact") compute the first two terms of the separation of local rays. #xr("ch-inverse") through #xr("ch-compatibility") construct a common system of signed observations and residue fields. After a return to probability in #xr("ch-central"), follow #xr("ch-calculus") through #xr("ch-coordinates") to the global height of a rational subspace. In #xr("ch-merge") through #xr("ch-swaps") we use entropy and curvature to bound the effect of simultaneous changes at independent blocks of primes.
 ]
+#route([Bundles on the line])[
+  In #xr("ch-bundles") through #xr("ch-variational") integer weights prescribe poles and zeros of sections. For real weights, read #xr("ch-jetmetric") through #xr("ch-optimum") and compare the two solutions in #xr("ch-parabolic").
+]
 #route([Conventions and references])[
   Rings are commutative with identity. Logarithms are natural unless otherwise specified. Chapter and result references are links. Each printed page number returns to the contents. Source guides use file names relative to the indicated project in the #link("https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html")[arithmetic archive].
 ]
