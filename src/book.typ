@@ -67,6 +67,7 @@
 #include "optimum.typ"
 #include "parabolic.typ"
 #include "horizontal.typ"
+#include "crossing.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
