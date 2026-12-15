@@ -176,7 +176,7 @@ Fix a finite set of labels on one experiment. Consider finite-dimensional $Qp$-s
 
 This is the first local meaning of the numerical rules. The vector space $E$ is an ordinary space over $Qp$ and every label gives a periodic family of lattices there. A second meaning will emerge when the labels themselves become subobjects in an integral category. That construction measures the loss in the reduction of a linear question.
 
-#exercises()
+#problems[
 
 #exercise([Cut conventions])[
   Show that the filtrations $Lambda_(s,x)$ are left-continuous and find their possible jumps in $[0,1)$. For one row write the degree as the negative integral of the exponent of the lattice over the period $(-1,0]$ when all columns have the same label.
@@ -188,4 +188,5 @@ This is the first local meaning of the numerical rules. The vector space $E$ is 
 
 #exercise([Elementary divisors])[
   For a matrix $(I ∣ B)$ with $B$ a nonsingular integral square matrix and one common label, put offset zero on $I$ and $t>=0$ on $B$. Show that the local loss is $sum_i min(t,a_i)$, where the $a_i$ are the valuations of the elementary divisors of $B$. Read off their multiplicities from the slopes of the loss.
+]
 ]

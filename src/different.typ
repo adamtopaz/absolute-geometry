@@ -148,7 +148,7 @@ We recall why the different occurs. Let $B' subset A'$ be rings of integers of a
 
 #source[The exact sequence is deduced here from the cost construction. For the classical arithmetic facts see Sutherland's MIT notes on #link("https://math.mit.edu/classes/18.785/2021fa/LectureNotes12.pdf")[the different], #link("https://math.mit.edu/classes/18.785/2021fa/LectureNotes15.pdf")[units] and #link("https://math.mit.edu/classes/18.785/2021fa/LectureNotes20.pdf")[cyclotomic fields]. The behavior of Kähler differentials under base change is in the #link("https://stacks.math.columbia.edu/tag/00RM")[Stacks Project, Differentials].]
 
-#exercises()
+#problems[
 
 #exercise([A tame quadratic extension])[
   Let $K=QQ_p (sqrt(p))$ for $p>=5$. Find $F$, compute the two ranks and the index in #xr("different-index"), and give the value of a generating obstruction on $sqrt(p)$.
@@ -160,4 +160,5 @@ We recall why the different occurs. Let $B' subset A'$ be rings of integers of a
 
 #exercise([Local versus global])[
   In $QQ(sqrt(5))$ compare the obstruction after completion at $5$ with its global value. Why does the appearance of new roots of order prime to $5$ in that completion impose no further condition on a derivation?
+]
 ]

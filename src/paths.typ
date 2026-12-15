@@ -119,7 +119,7 @@ The obstruction concerns the intrinsic distance on the finite flag space. It lea
 
 #source[See project 11, #raw("M68071.lean"), lines 36–65, for norms, distances of comparable observations and orthogonality in the independent case. The four-outcome calculation is a test of our first metric. The filtered target of the source satisfies a CAT(0) inequality, as in #raw("M44698.lean") and #raw("M44585.lean").]
 
-#exercises()
+#problems[
 
 #exercise([Three outcomes])[
   Show that for three outcomes the intrinsic metric is CAT(0) for arbitrary positive masses. Hint: near the full ray the normal sections are a collection of rays joined at their endpoints. Give a global product or convex-subset description.
@@ -131,4 +131,5 @@ The obstruction concerns the intrinsic distance on the finite flag space. It lea
 
 #exercise([Orthogonal projection])[
   For a chain $X_i$, determine whether the nonexpanding map in #xr("chain-isometry") necessarily has its image in the cone of decreasing nonnegative coordinates. If needed compose with nearest-point projection in weighted Euclidean space to obtain a retraction.
+]
 ]

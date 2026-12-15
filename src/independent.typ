@@ -111,7 +111,7 @@ The following example is about independence alone. It precedes any requirements 
   Take $K=QQ$, $C=QQ(sqrt(2))$. A single two-outcome experiment supplies four steps whose incidence relations recover multiplication by $sqrt(2)$. The scalar can then be used without naming the experiment. This is why the statement about the one-point experiment before descent in #xr("ch-realization") has to be distinguished from #xr("constant-field").
 ]
 
-#exercises()
+#problems[
 
 #exercise([The equality of the two orders])[
   Verify the four-block argument for two maps of subquotients explicitly. Track how adding elements of $S_0 star T+S star T_0$ changes the final block.
@@ -123,4 +123,5 @@ The following example is about independence alone. It precedes any requirements 
 
 #exercise([Dropping the rank identity])[
   In which steps of the proof of #xr("constant-field") does one need independence for unary subspaces, and in which does one need it for higher arities?
+]
 ]

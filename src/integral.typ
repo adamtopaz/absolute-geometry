@@ -168,7 +168,7 @@ Before extending to subobjects with no floor, we show how integers act on a latt
   For the matrix with columns $(1,1)$ and $(1,-1)$ the Smith invariants are $1$ and $2$. At two the deficiency from $2h$ is $min(h,1)$, and at odd primes it is zero. In classical integer coordinates the extra equation is equality of the two parities.
 ]
 
-#exercises()
+#problems[
 
 #exercise([A change in the constraint rows])[
   Prove directly from the formula for $ell$ that a unimodular change of the constraint rows does not change the degree. Include the case when the changed matrix loses all its standard columns.
@@ -176,4 +176,5 @@ Before extending to subobjects with no floor, we show how integers act on a latt
 
 #exercise([Shifts and order])[
   Show that $delta(S,T[t])$ is a decreasing convex function of $t$. For convexity compare increments of $ell(S+T[t])$ over intervals of the same length by translating the first summand.
+]
 ]

@@ -113,7 +113,7 @@ Over the field $FF_q$ the square in this chapter is an ordinary *relative* produ
 
 On the absolute square of $Spec ZZ$, the corresponding diagrams behave differently. #xr("ch-square") shows that the diagonal has dense image in the underlying topological space. It cannot define a closed effective Cartier divisor in the usual topology there. Also the only ordinary endomorphism of $Spec ZZ$ is the identity. In #xr("ch-cycles") we obtained powers as correspondences and proved that their intersections recover the local factors. A proof of the estimate required in #xr("finite-zeta") still needs a quantitative input. The curve argument explains why counting the same points is only one part of that task.
 
-#exercises()
+#problems[
 
 #exercise([A torus of frequencies])[
   Write $P_C (T)=product_(i=1)^(2g) (1-alpha_i T)$ over $CC$. Derive $a_n=sum_i (alpha_i slash sqrt(q))^n$. Recover #xr("curve-kernel") from the root theorem and explain why the converse needs a rationality assertion.
@@ -125,4 +125,5 @@ On the absolute square of $Spec ZZ$, the corresponding diagrams behave different
 
 #exercise([Different curves])[
   Replace the square by $C times C'$ for two smooth projective curves. Prove the analogous negativity statement for combinations of graphs of nonconstant maps $C arrow.r C'$ and the two fibers. Give a bound for the coincidence degree of two distinct such maps.
+]
 ]

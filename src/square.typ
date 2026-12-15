@@ -155,7 +155,7 @@ There is also an equation which keeps track of the operation itself. Let $U_n$ b
 
 An equation between entries is weaker than an equation between operations, as #xr("cost-forget") shows. We exploit both possibilities. The entry equations define power correspondences. The loss incurred on passing to entries leads to an entropy theory.
 
-#exercises()
+#problems[
 
 #exercise([Line bundles])[
   Give a direct proof of #xr("product-pic") by writing transition matrices on rectangles. Use the fact that any finite collection of nonempty opens in each of the other factors has nonempty intersection.
@@ -171,4 +171,5 @@ An equation between entries is weaker than an equation between operations, as #x
 
 #exercise([All self-maps])[
   Describe the endomorphism monoid of the absolute product of $m$ copies of $XZ$, including the order of composition. Determine its group of units.
+]
 ]

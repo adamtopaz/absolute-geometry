@@ -152,7 +152,7 @@ The obstruction in #xr("indep-extension") has a simple resolution. First admit a
   Normalized base change gives a coefficient geometry for separable algebraic points. After choosing an inclusion of a number field into an algebraic closure of the constant field it gives an independent rank over the compositum. The construction at this stage concerns the ranks. An integral structure and a comparison with reduction modulo a prime require additional data.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Two embeddings])[
   For a quadratic extension split $L tensor_K L$ explicitly and recover the two diagonal idempotents in the proof of #xr("separable-grid"). Which argument fails for a purely inseparable extension?
@@ -164,4 +164,5 @@ The obstruction in #xr("indep-extension") has a simple resolution. First admit a
 
 #exercise([Near invariance])[
   For the pointwise rank on a finite uniform sample, compare #xr("almost-invariant") with averaging over the finite permutation group. Why does a midpoint argument apply in a situation where adding subspaces by linear interpolation is not defined?
+]
 ]

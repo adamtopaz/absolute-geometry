@@ -113,7 +113,7 @@ Each certificate of a finite family of weights is then an analytic function on t
 
 The first coordinate measures displacement of powers of the uniformizer. The second measures the variation of units, which absolute value alone cannot see. For a finite extension $K$ the same proof on a deep group of principal units replaces $a$ by a $QQ_p$-linear endomorphism of $K$.
 
-#exercises()
+#problems[
 
 #exercise([Two global weights])[
   On $QQ(sqrt(2))$ compute both real logarithms of $1+sqrt(2)$, and the sum of all finite logarithms. Show that compatibility under both embeddings rules out retaining just one of the two real logarithms as the normalized global reading.
@@ -125,4 +125,5 @@ The first coordinate measures displacement of powers of the uniformizer. The sec
 
 #exercise([A principal unit])[
   For odd $p$ take $ell(x)=log_p (x) slash p$ on $QQ_p^times$. Show that $ell(1+p)$ is a unit. Determine a common disc of convergence of the exponential readings for all nonzero rational inputs.
+]
 ]

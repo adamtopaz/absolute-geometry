@@ -232,7 +232,7 @@ A lower bound alone is dangerous. A real zero of $zeta_K$ can give a singularity
 
 #source[Compare the quantifiers in #raw("Statements/ExtendedRiemannHypothesis.lean"). Entireness is asserted for the pole-removed function, with its values specified by the Dirichlet series on $re s>1$. The assertion concerns all number fields and zeros with strictly positive real part. The argument above is a mathematical deduction from the imported finite estimate. It has not been checked in Lean.]
 
-#exercises()
+#problems[
 
 #exercise([The constant term])[
   Write $zeta_K (s)=r_K (s-1)^(-1)+c_K+bigO(s-1)$. Express $b_K$ in terms of $c_K slash r_K$ and $R_K (0)$. In particular, find the constant coefficient of the Laurent expansion of $calK$ at zero.
@@ -252,4 +252,5 @@ A lower bound alone is dangerous. A real zero of $zeta_K$ can give a singularity
 
 #exercise([Signs])[
   The inequalities of #xr("telescope") are compatible with a function as large as $e^(-t slash 3)$ if only the first bound is retained. Compare this example with the sign of the residue of $-zeta'_K slash zeta_K$ at a real zero and the sign of $calK$ on $(-1 slash 2,0)$.
+]
 ]

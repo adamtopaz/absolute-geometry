@@ -114,7 +114,7 @@ Identify questions of distance zero and complete each metric space. Denote the r
   The countable construction in #xr("lattice-complete") can use members of the directed family itself by enlarging at each step. Intersect its limiting sequence with $T$ and apply #xr("rank-calculus").
 ]
 
-#exercises()
+#problems[
 
 #exercise([Discreteness at the point])[
   At the one-point experiment all flags are zero. Show that $cal(L)_n (*)$ is the ordinary lattice of subspaces of $K^n$, with its usual integral rank.
@@ -126,4 +126,5 @@ Identify questions of distance zero and complete each metric space. Denote the r
 
 #exercise([Completeness by nested sequences])[
   Assume only strictness of rank and existence of limits in $rho$ for every monotone sequence. Prove metric completeness by selecting a subsequence with summable successive distances and comparing the joins and meets of its tails.
+]
 ]

@@ -132,7 +132,7 @@ This extension retains a finite sample at every stage. For example one can take 
 
 #source[Project 11, #raw("M45710.lean") and #raw("M17735.lean"), uses approximation by bits to pass from the fair-bit model to the model with all finite alphabet sizes. The argument above separates continuity of the rank from the later continuity of local arithmetic degrees. The latter has to hold uniformly for every prime.]
 
-#exercises()
+#problems[
 
 #exercise([What happens on the boundary?])[
   Take a Bernoulli variable with probabilities $1-s,s$ and let $s$ decrease to zero. Compare the limits of the filtration in $d$ and of the rank of its zero cut. Explain the use of strictly positive limiting laws.
@@ -144,4 +144,5 @@ This extension retains a finite sample at every stage. For example one can take 
 
 #exercise([Recognizing independence])[
   Extend the criterion of zero pairing from #xr("pair-bounds") to two countably valued observations of finite entropy. You may argue first with finite truncations and use monotonicity of mutual information under coarsening.
+]
 ]

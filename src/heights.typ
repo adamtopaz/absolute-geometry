@@ -102,7 +102,7 @@ For a rational divisor $D=sum d_p [p]$ let $D^+,D^-$ denote its Jordan decomposi
   The collision calculation gives the *identity* of the two quantities with height and radical. It does not bound their ratio. Such a bound has to prevent large intersection multiplicities from concentrating at too few primes. The four rows in #xr("four-row") and the polynomials on jets of #xr("ch-jets") will serve complementary purposes in the arithmetic estimates.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Products and Segre coordinates])[
   Prove that the Segre embedding adds heights exactly. For a Veronese embedding of degree $m$ prove the corresponding equality with multiplication by $m$. Interpret the height of four sections as the size of a chosen cross-ratio.
@@ -114,4 +114,5 @@ For a rational divisor $D=sum d_p [p]$ let $D^+,D^-$ denote its Jordan decomposi
 
 #exercise([Ramified pullback])[
   Let $r_K (x)$ denote the normalized degree of the reduced collision divisor in #xr("collision"). For $L slash K$ finite, prove $r_L (x)<=r_K (x)$ and bound the difference by the normalized degree of the relative different on $Spec ox_L$. Explain the significance of wild ramification.
+]
 ]

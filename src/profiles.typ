@@ -172,7 +172,7 @@ Let $pi_D$ be any surjective coefficient matrix with kernel $D$.
 
 #source[The structures compared here are #raw("M03434.w961244"), #raw("M24585.w738040") and #raw("M52314.v556251") of project 11. The completion axiom follows because a monotone sequence of bounded total length is Cauchy. The sequence of reductions at nonpositive integral floors determines a unique profile by inserting all intermediate floors. The formulas in #xr("profile") and #xr("profile-complete") give the supremum and tail requirements. To restrict to integer matrices one simply forgets the additional matrix operations.]
 
-#exercises()
+#problems[
 
 #exercise([An unstable kernel])[
   Compute the kernel of multiplication by $p$ on each $ZZ_p slash p^n ZZ_p$. Find its image in each strictly shorter quotient. Relate the result to injectivity in #xr("local-realization").
@@ -184,4 +184,5 @@ Let $pi_D$ be any surjective coefficient matrix with kernel $D$.
 
 #exercise([Length on quotients])[
   Let $D_X subset.eq D_Y$ and $H$ be a matrix inducing an isomorphism on the two ambient coefficient spaces. Prove $rel(H X,H Y)=rel(X,Y)$ by two methods, one using the definition and one using the matrix identity.
+]
 ]

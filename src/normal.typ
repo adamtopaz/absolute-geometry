@@ -109,7 +109,7 @@ This formula also works for the zero flag. Closed upper rays matter there becaus
 
 #source[This is the law #raw("w159699") in #raw("M17294.lean") with #raw("w585380") of #raw("M64137.lean"). The initial object of the source requires it on chains. A later object, #raw("w058570") in #raw("M35644.lean"), requires a Gaussian relative position for every pair, with unspecified off-chain covariance. These are different requirements.]
 
-#exercises()
+#problems[
 
 #exercise([Failure of a common classical realization])[
   In a model satisfying #xr("calibration"), let $X,Y$ be independent fair bits and $Z=X+Y$ modulo two. Show that the three image filtrations are pairwise orthogonal and that the midpoint of each pair is the same point. Deduce that they cannot lie in a common Euclidean flat.
@@ -121,4 +121,5 @@ This formula also works for the zero flag. Closed upper rays matter there becaus
 
 #exercise([One direction at a time])[
   Suppose a pair law of finite second moments has repetition symmetry for all of its projections on lines of rational slope. Prove that the law is Gaussian. Which part of this reasoning is needed if only the two coordinate projections are known?
+]
 ]

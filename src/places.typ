@@ -162,7 +162,7 @@ on Laurent polynomials. Its multiplicativity follows by choosing in each factor 
 
 On the complex fiber of the same model the region $abs(T),abs(U)>=1$ is the annulus $1<=abs(T)<=p^n$. Its width in the coordinate $log abs(T)$ is again $n log p$. The two choices of inequalities correspond to the opposite signs of $log abs(p)$ at these places. The non-Archimedean interval has canonical Gauss points. At a fixed complex radius there is generally a full circle of points before conjugation. See #link("https://arxiv.org/abs/1404.0279")[Baker, Payne and Rabinoff] for the general theory of skeleta of non-Archimedean curves.
 
-#exercises()
+#problems[
 
 #exercise([The closed fiber inside the disc])[
   A point of the closed $p$-adic unit disc gives a map $ZZ_p [T] arrow.r ox_E$, where $E$ is its completed residue field. Determine the prime of $FF_p [T]$ obtained by reduction of the Gauss seminorms $r=1$ and $0<r<1$.
@@ -174,4 +174,5 @@ On the complex fiber of the same model the region $abs(T),abs(U)>=1$ is the annu
 
 #exercise([The central fiber])[
   On $QQ[T]$ with trivially valued coefficients, write down a nontrivial multiplicative norm with $abs(T)<1$. Find its kernel and explain why a point above the trivial central point need not itself have trivial absolute value.
+]
 ]

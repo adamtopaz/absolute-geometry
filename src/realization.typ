@@ -95,7 +95,7 @@ We distinguish three constructions. A linear question over $A$ may be completed 
   The assertion concerns named subobjects and arrows between objects already on the base. An arbitrary family of abstract isomorphisms on a cover can require descent of the objects themselves. One can pass to the associated stack for that purpose. The subspace calculations in this book require only the graph and subobject descent just proved.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Detection on one sample])[
   Show that a scalar identity involving finitely many ranks is valid on all the experiment lattices if and only if it is valid on the corresponding finite-coordinate expressions on $Omega$. Explain which continuity is needed to extend such an identity to the full completion.
@@ -107,4 +107,5 @@ We distinguish three constructions. A linear question over $A$ may be completed 
 
 #exercise([A graph inverse])[
   Write out the graph of the factorization through the cokernel in #xr("abelian"). Check directly that the composite of the induced isomorphism $S slash N arrow.r I slash T_0$ with the transposed graph is its identity relation.
+]
 ]

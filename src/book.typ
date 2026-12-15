@@ -31,5 +31,6 @@
 #include "capacity.typ"
 #include "integral.typ"
 #include "profiles.typ"
+#include "building.typ"
 #include "weil.typ"
 #include "critical.typ"

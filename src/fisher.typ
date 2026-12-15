@@ -211,7 +211,7 @@ is the pullback of a Riemannian metric on the open simplex. It may be degenerate
 
 This is the finite-simplex argument for Čencov's theorem. See the discussion of congruent embeddings in #link("https://arxiv.org/abs/1404.0198")[Montúfar, Rauh and Ay]. On a fixed field the freedom in #xr("fisher-classification") concerns the form used to contract the algebraic differentials. On a smooth simplex the preceding uniqueness concerns the metric on variations of the probabilities themselves.
 
-#exercises()
+#problems[
 
 #exercise([Second logarithmic derivative])[
   Let $D:K arrow.r K$ be an ordinary derivation. Check that $ell(x)=D^2(x) slash x-(D(x) slash x)^2$ is a homomorphism on $K^times$. Show that its cost is $sum_i (D a_i)^2 slash a_i$, omitting zeros. Why does it suffice to take sums of these examples in finite transcendence degree if real linear combinations of the partial derivatives are allowed as velocities?
@@ -231,4 +231,5 @@ This is the finite-simplex argument for Čencov's theorem. See the discussion of
 
 #exercise([Cone and closure])[
   Show that every nonzero generator of the positive cone in #xr("ordered-conormal") has strictly positive Shannon component. Construct a sequence of positive multiples of binary classes whose images under $Phi$ tend to $(0,dx x tensor dx x)$ for a transcendental $x$. Explain where the closure is needed.
+]
 ]

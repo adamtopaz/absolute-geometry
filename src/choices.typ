@@ -174,7 +174,7 @@ To include all other factors, enlarge $T(k,k)$ by one absorbing operation $bot_n
   Map each additional factor into this larger operad by keeping selectors and sending every other choice to the absorbing operation. This respects substitution. Indeed, summing leaf weights in each branch shows that a composite can be a selector only if the root is a selector, in which case it is a selector precisely when its selected branch is. The distinction between the original two marks thus survives. Finally, extending marked maps by the operadic universal property already respects every proposed mark.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Idempotent probabilities])[
   Replace rational stochastic matrices by row-sum-one matrices over a commutative ring $A$. Describe deterministic arrows by partitions of $Spec A$ into clopen subsets. What happens when $A$ is local?
@@ -193,3 +193,4 @@ To include all other factors, enlarge $T(k,k)$ by one absorbing operation $bot_n
 ]
 
 #source[For Markov categories see #link("https://arxiv.org/abs/1908.07021")[Fritz, _A synthetic approach to Markov kernels_]. For the relation between operadic substitution and entropy see #link("https://arxiv.org/abs/2107.09581")[Bradley, _Entropy as a Topological Operad Derivation_]. The marked tests and the coefficient monoid used here are part of the proposed geometry.]
+]

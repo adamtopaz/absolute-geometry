@@ -98,7 +98,7 @@ This records the variation of a carry under a displacement of the first digit. T
 
 #source[In project 11, #text(font:"DejaVu Sans Mono",size:8pt)[M36453.lean], lines 11–96, defines the digit indices, normalized weights, polynomial subspaces, Witt evaluations, coefficients $D$ and translated order conditions. Its ambient Witt vectors have infinitely many coordinates. Every polynomial under discussion uses only the indicated initial digits, so the truncations here give the same evaluations.]
 
-#exercises()
+#problems[
 
 #exercise([A line and a graph])[
   Write the two equations of the length-two jet of $Y=X^2+1$. Check the smooth truncation statement directly and identify the Frobenius twist of the differential in the last digit.
@@ -114,4 +114,5 @@ This records the variation of a carry under a displacement of the first digit. T
 
 #exercise([Nonlinear translation])[
   Determine $D_((i,0)) X_1$ for $1<=i<=p$ and compare with ordinary Hasse derivatives. Explain the need for a weighted order when equations at distinct Witt translates are combined.
+]
 ]

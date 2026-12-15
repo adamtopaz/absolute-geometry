@@ -54,6 +54,10 @@
 #let exercises()=[
   == Exercises
 ]
+#let problems(body)=block(breakable:false,width:100%,above:18pt)[
+  #exercises()
+  #body
+]
 #let exercise(name,b,key:none) = block(above:8pt,below:6pt,width:100%,breakable:false)[
   #ex-counter.step()#text(fill:green,weight:"bold")[#context str(atchap(here())).#context ex-counter.display("1")]#h(0.6em)#if name!=none [*#name.* ]#b
 ]

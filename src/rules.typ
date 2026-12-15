@@ -137,7 +137,7 @@ Let $K subset.eq RR$ be a subfield. A rule on probabilities is defined only for 
 
 #source[For the connection between entropy and homogeneous cocycles compare #link("https://arxiv.org/abs/2409.08462")[Im and Khovanov, §4.2]. For integral arithmetic derivatives compare #link("https://arxiv.org/abs/2106.16165")[Pasten]. The prime-field entropy formula and its chain rule are studied by #link("https://arxiv.org/abs/1903.06961")[Leinster], following Kontsevich.]
 
-#exercises()
+#problems[
 
 #exercise([A torsion rule])[
   Construct the nonzero rule on $P_ZZ$ with values in $ZZ slash 2 ZZ$ that kills every $d_p$ and detects the sign class. Give its value directly in terms of the negative entries.
@@ -153,4 +153,5 @@ Let $K subset.eq RR$ be a subfield. A rule on probabilities is defined only for 
 
 #exercise([The class of the characteristic])[
   For $k=FF_p (t)$ show that $1 tensor t$ maps to a basis of the Kähler differentials, but $beta$ has a nonzero kernel. Deduce why the description of costs on a perfect residue field needs modification on a function field.
+]
 ]

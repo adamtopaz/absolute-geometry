@@ -123,7 +123,7 @@ Call a $ZZ_p$-valued rule of precision loss at most $h$ one whose value modulo $
   For sharpness take $b=0,c=1$. The cost on $(1+2^(s+1),-2^(s+1))$ has valuation $s-1$ because the first logarithm has valuation $s+1$ and the second unit is $-1$. This choice agrees with $(1,0)$ modulo $2^(s+1)$.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Small rings])[
   For $n=4,8,9$ use the displayed monoid-ring relations to compute $I_A slash I_A^2$ by hand. Compare the answers with #xr("finite-invariants").
@@ -135,4 +135,5 @@ Call a $ZZ_p$-valued rule of precision loss at most $h$ one whose value modulo $
 
 #exercise([Fermat quotients])[
   For $p$ odd and $p$ not dividing $n$, write the entropy of $U_n$ modulo $p$ in terms of $(n^(p-1)-1) slash p$. Derive the product identity for these quotients modulo $p$.
+]
 ]

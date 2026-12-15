@@ -120,7 +120,7 @@ Use affine coordinates $x_1,dots,x_d$ and set $x_(d+1)=1-sum_(i=1)^d x_i$. In $b
   In characteristic zero the geometric inequality used the differential of a nonconstant parameter. For a number field $K$, $Omega^1_(K slash QQ)=0$. Thus the Fisher reading used in this chapter vanishes identically even when the universal entropy is large. The prime directions in #xr("kz"), the integral obstruction in #xr("ch-different") and the carries in #xr("ch-witt") survive. To obtain an arithmetic inequality one needs a way to compare these local data simultaneously.
 ]
 
-#exercises()
+#problems[
 
 #exercise([The defect divisor])[
   In #xr("mason"), express $R_"log"$ in terms of the usual ramification divisor and $f^* (0+1+infinity)$. Compute it for $x=t^m$ both when $m$ is invertible and after removing a purely inseparable factor.
@@ -132,4 +132,5 @@ Use affine coordinates $x_1,dots,x_d$ and set $x_(d+1)=1-sum_(i=1)^d x_i$. In $b
 
 #exercise([The changing base field])[
   Take $K=k(C)$ in characteristic zero. Use the collision table in #xr("collision") with values in $K$ to express the right hand side of #xr("mason") through the support of the universal cost. Explain which argument breaks down in positive characteristic even for a separable map.
+]
 ]

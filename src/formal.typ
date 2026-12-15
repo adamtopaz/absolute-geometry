@@ -149,7 +149,7 @@ is operadic by the calculation at the start of #xr("sec-universal"). The two cop
 
 Thus the tangent comparison has two presentations. In the raw weights there is a first-order difference of totals. In the cost operad all entries agree and the operations still differ. The map above converts the first distinction into the second.
 
-#exercises()
+#problems[
 
 #exercise([A chain of three merges])[
   Compute $eta_A (a,b,c,1-a-b-c)$ using two different binary trees, with no assumptions of invertibility. Verify equality using $q$ in the monoid ring itself.
@@ -165,4 +165,5 @@ Thus the tangent comparison has two presentations. In the raw weights there is a
 
 #exercise([An asymmetric measurement])[
   Apply #xr("measured-tower") with $X=XZ$ and $Y=Spec FF_p$, and then interchange the factors. Describe the rings in degree two using the computation of $Krel(ZZ)$ in the next chapter. Which part of the definition prevents a contradiction with symmetry of $boxtimes$?
+]
 ]

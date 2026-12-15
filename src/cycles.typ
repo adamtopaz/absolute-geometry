@@ -193,7 +193,7 @@ Again a finitely generated ideal suffices. The following formula displays the en
   For $i=4$ and $j=10$, the primes are $2,3,7$ as in #xr("integers-fixed"), now with multiplicities $3,2,1$. The logarithmic degree is $3 log 2+2 log 3+log 7$. Its reduced support is unchanged. This is the first example in which the powers retain higher congruence information.
 ]
 
-#exercises()
+#problems[
 
 #exercise([Inversion])[
   From the degrees at $j=2,3,4,7$ compute the contributions at norms $2,3,4,7$ for $X=XZ$. Repeat with $X=Spec ZZ[i]$. Account separately for the prime above $2$.
@@ -209,4 +209,5 @@ Again a finitely generated ideal suffices. The following formula displays the en
 
 #exercise([The support of the comparison])[
   Show that $Gamma_1 (XZ)$ is strictly larger than the diagonal although $r(Gamma_1 (XZ))=XZ$. For $j>=2$ show that $r(Gamma_j (XZ))$ is the reduced finite scheme of #xr("integers-fixed"). Why does this computation on ordinary schemes alone fail to detect #xr("power-test")?
+]
 ]

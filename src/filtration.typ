@@ -145,7 +145,7 @@ The function $r(X(a))$ is the closed upper tail of a probability law $mu_X$. Thi
 
 #source[The conditions in #xr("L2-filtration") are those of #raw("w560912") in project 11, #raw("M81685.lean"), lines 13–21. Its functions #raw("w282760") and #raw("w823143") at the end of that file use the directed integral and the distance formula of #xr("threshold-rel"). This verifies the metric convention including the factor two.]
 
-#exercises()
+#problems[
 
 #exercise([A Euclidean factor])[
   Adding a scalar weight $b$ to $X$ gives $X[b](a)=X(a-b)$. Show that $Filt(W)$ is isometric to the product of $RR$ and its centered subspace by sending $X$ to its mean and its translate of mean zero.
@@ -157,4 +157,5 @@ The function $r(X(a))$ is the closed upper tail of a probability law $mu_X$. Thi
 
 #exercise([Stability exponent])[
   Optimize the bound of #xr("single-cut") in $h$. Construct two correlated random variables of bounded marginal density for which the order $d^(2 slash 3)$ of the probability of crossing a fixed threshold is attained as $d arrow.r 0$.
+]
 ]

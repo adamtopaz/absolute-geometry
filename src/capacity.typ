@@ -153,7 +153,7 @@ The point of the quantifiers is that a certificate for each matrix may use choic
   Finally transform every degree by applying the same repetition to all its labels, leaving offsets fixed. The linear laws, the valuation law and the comparison are inherited, including the independent context law by regrouping the copies. The adelic bound holds because the real degree of the transformed rank at *every* offset is the corresponding transformed degree. Take a converging subnet as in #xr("harmonic-stabilize"), now including all the local values. Even without initial Gaussianity, the degrees converge. In fact outside a bounded range of thresholds the absolute integrals are uniformly small by the second moment bounds, and inside use the decreasing integrands and finite grids. This proves the adelic bound by the same argument with supporting vectors. The aligned copies in #xr("harmonic-stabilize") give distances tending to zero for every input. Lemma #num("label-control") now proves the repetition symmetry for the local values.
 ]
 
-#exercises()
+#problems[
 
 #exercise([A prescribed demand])[
   For row $(a,b)$ with $a b!=0$ and a differentiable offset point write the capacity in terms of the derivative in the second coordinate. Recover the binary formula above and determine all equality cases in $C<=L_V (0)$.
@@ -165,4 +165,5 @@ The point of the quantifiers is that a certificate for each matrix may use choic
 
 #exercise([Finite conflicts])[
   Prove that a strict violation of the numerical condition in #xr("simultaneous") can be detected using only finitely many primes and finitely many generating inequalities of their ordered spaces. Explain why the proof need not supply a bound on the size of such a certificate.
+]
 ]

@@ -188,7 +188,7 @@ $ Sq = AS(P_ZZ ⨿_D P_ZZ). $
 ]
 
 The argument also shows that evaluation of integer choices carries more information than the bare entries in $Mcoef$. Equality of entries cuts out a relation containing the diagonal. We will use that larger relation to define correspondences.
-#exercises()
+#problems[
 
 #exercise([Three adjoints])[
   For an ordinary Zariski sheaf $Y$, put $j_* Y(H)=Y(r_0 H)$ on charts, with $Y$ evaluated as a functor of schemes. Verify descent and prove $iota adj r adj j_*$. Compare the numbers of sections of $iota XZ$ and $j_* XZ$ on a test with two field marks.
@@ -204,4 +204,5 @@ The argument also shows that evaluation of integer choices carries more informat
 
 #exercise([Equations in a slice])[
   In $Eabs slash XZ$ prove that $bb(A)$ is a local ring object by showing that the unit condition for $x$ or $1-x$ gives a cover. Express the analogous statement for finitely many elements generating the unit ideal. Show that the pullback of this ring to an ordinary scheme has the expected sections on its ordinary opens.
+]
 ]

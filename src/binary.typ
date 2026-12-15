@@ -86,7 +86,7 @@ It has coefficients in $K$. The kernel of the map from $Krel(K)$ to such divisor
 
 The same argument works over any characteristic-zero field. In characteristic $p$ the multiplicities in the table can disappear on reduction. It would therefore be incorrect to compute reduced support by first reducing these coefficients modulo each prime.
 
-#exercises()
+#problems[
 
 #exercise([The exceptional prime])[
   Compute the vector space on four-term symbols for $FF_2$, and compare with $Krel(FF_2)$. Identify the step in the binary presentation which fails.
@@ -98,4 +98,5 @@ The same argument works over any characteristic-zero field. In characteristic $p
 
 #exercise([Change of field])[
   Under a finite extension of number fields show that $D(x)$ pulls back as a divisor with multiplicities. Give an example where the normalized degree of its reduced support changes.
+]
 ]

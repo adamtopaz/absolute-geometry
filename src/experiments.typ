@@ -128,7 +128,7 @@ For the alphabet consisting solely of fair bits the same argument applies to the
 
 #source[The two coordinate systems are #raw("w656522") and #raw("v642603") in project 11, #raw("M64137.lean"), lines 13–49. Its renamings fix the coordinates outside a finite set and descend on that set to permutations. The orbit calculation explains why the invariance there is precisely the invariance needed for numerical functions of finitely many simultaneous observations. The statement about all sheaves is included here to control descent of subspaces later.]
 
-#exercises()
+#problems[
 
 #exercise([A conditioning obstruction])[
   Give two dyadic states over the same dyadic state whose conditionally independent coupling fails to be dyadic. Verify the existence of a different dyadic coupling explicitly.
@@ -140,4 +140,5 @@ For the alphabet consisting solely of fair bits the same argument applies to the
 
 #exercise([Mixtures])[
   Give the finite-law construction its flattening map from a law of laws to a single law. Verify associativity by clearing denominators and compare with the substitution of choices in #xr("ch-choices").
+]
 ]
