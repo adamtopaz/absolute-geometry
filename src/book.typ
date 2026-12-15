@@ -99,6 +99,7 @@
 #include "apartments.typ"
 #include "information.typ"
 #include "relative.typ"
+#include "interior.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"

@@ -19,7 +19,7 @@ The [price of a common letter](src/perimeter.typ) is half the perimeter of the c
 
 [Common coordinates for observations](src/information.typ) gives a test for when the entropy of the largest common reading is a positive semidefinite kernel. The lattice must be distributive and each pair conditionally independent over its common reading. When this holds, the same coordinates represent every matrix rank on the lattice. Two fair bits and their parity illustrate why independence of pairs alone is insufficient.
 
-[Realizing labeled ranks](src/relative.typ) gives two increasing families of actual subspaces, a dimension on finite intervals and a description of their duals.
+[Realizing labeled ranks](src/relative.typ) gives two increasing families of actual subspaces, a dimension on finite intervals and a description of their duals. [Interpolating two subspaces](src/interior.typ) uses a sort in a modular lattice to bound the integral of the error made by taking an intersection in a quotient.
 
 The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
 
