@@ -60,6 +60,7 @@
 #include "saturation.typ"
 #include "variational.typ"
 #include "jetmetric.typ"
+#include "systems.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
