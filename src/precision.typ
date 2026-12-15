@@ -56,7 +56,7 @@ Use the binary entropy $Hb(t)=-t log t-(1-t)log(1-t)$ with the continuous endpoi
   Suppose $P_q=A+E+B$ with $A$ rational and each entry of $B$ in $d ZZ$ for some integer $d>=2$. Put
   $ b=norm(E)_1, quad R=max(1,norm(A)_1,norm(B)_1). $
   For any $0<rho<1$ with $3 b^(1-rho) R^rho<1$, every modular plane $Phi$ satisfies
-  $ 4L-frac(4 Hb(rho),rho)<=Phi(A;u)<=4L. $
+  $ 4L-frac(2 sqrt(2) Hb(rho),rho)<=Phi(A;u)<=4L. $
   No bound is required on the denominators of $A$.
 ]
 
@@ -74,7 +74,7 @@ We give the proof in stages. A fraction $rho$ of the cells in a large square wil
   Let $D$ be rational, $K>=0$, and suppose
   $ P_q slash 2 approx_(q^(-6)) D, quad norm(D)_infinity<=q^K. $
   Then for every modular plane
-  $ Phi(D;u)>=4 log q-4(1+log(4(K+8))). $
+  $ Phi(D;u)>=4 log q-2 sqrt(2)(1+log(4(K+8))). $
 ]
 
 #proof[
@@ -126,7 +126,7 @@ where $z$ runs over the lower left corners of all coarse cells. All four positio
   Let $U$ be a product obtained by fixing counts as in #xr("grid-count"), and let $r=ceil(rho T) slash T$. For an absolute constant $C_0$, every ordinary spectral value satisfies
   $ frac(F(U),n') <= r c V_A (F) + sigma(F) cal(B)(r), $
   where
-  $ cal(B)(r) = (4c(1-r)+32M+C_0 c slash m)L +4c Hb(r). $
+  $ cal(B)(r) = (4c(1-r)+32M+C_0 c slash m)L +2 sqrt(2)c Hb(r). $
 ]
 
 #proof[
@@ -142,17 +142,17 @@ where $z$ runs over the lower left corners of all coarse cells. All four positio
 
   For one allocated copy move from $f(x_a)$ simultaneously toward the four fixed sites $c_(a u)$ to fraction $t$. By #xr("coupled-move") its value there is at most $t V_A (F)$. Moving to the actual midpoints costs at most $L e_a$ where
   $ e_a=sum_u d([f(x_a),i(c_(a u))]_t,f(x_(a u))). $
-  The binary label shared by the four midpoint sites has cost per nat at most $4t$ by the tree through the center. By #xr("spectral-subset") the value of the full local sum is therefore at most
-  $ mu t V_A (F)+4t(k-mu)L+mu L e_a+4t log binom(k,mu). $
+  For the common label on the four sites, apply the same argument to a binary diagonal and divide by $log 2$. The tour of the four fixed sites has length at most $4 sqrt(2)$ by normalization. Hence #xr("label-tour") bounds the cost of the midpoint label per nat by $2 sqrt(2)t+e_a$. By #xr("spectral-subset") the full local sum has value at most
+  $ mu t V_A (F)+4t(k-mu)L+mu L e_a+(2 sqrt(2)t+e_a)log binom(k,mu). $
 
-  The contractions along the internal edges are local operations since adjacent midpoints coincide. Rounding the boundary positions costs at most $8g k L slash m$ per block. By #xr("mesh-motion") the sum of the terms $mu L e_a$ over a block is $O(k g L slash m)$. After adding across all blocks and dividing by $n'$, the combined movement cost is at most $C_0 c L slash m$.
+  The contractions along the internal edges are local operations since adjacent midpoints coincide. Rounding the boundary positions costs at most $8g k L slash m$ per block. By #xr("mesh-motion") the sum of the terms $(mu L+log binom(k,mu))e_a$ over a block is $O(k g L slash m)$ since $log binom(k,mu)<=k log 2<=k L$. After adding across all blocks and dividing by $n'$, the combined movement cost is at most $C_0 c L slash m$.
 
   Finally $log binom(k,mu)<=k Hb(mu slash k)$ by the binomial theorem at success probability $mu slash k$. The mean of $mu slash k$ over all cells and blocks is $r$, so concavity gives
-  $ sum 4t log binom(k,mu)<=4t T Hb(r)=4c n' Hb(r). $
+  $ sum 2 sqrt(2)t log binom(k,mu)<=2 sqrt(2)t T Hb(r)=2 sqrt(2)c n' Hb(r). $
   The other local costs sum to $r c n' V_A (F)+4c(1-r)n' L$. The marked diagonals add at most $32M n' L$. This proves the estimate and we undo the normalization.
 ]
 
-The entropy appears here in its ordinary meaning, the logarithmic number of choices of a subset of a prescribed size. The fraction of those choices paid at a given location depends on geometry. It is bounded by the total distance of the four side indices from their center.
+The entropy appears here in its ordinary meaning, the logarithmic number of choices of a subset of a prescribed size. The fraction of those choices paid at a given location depends on geometry. It is governed by a tour of the four sites in cyclic order.
 
 == Passing to the modular plane <sec-precision-transfer>
 
@@ -170,13 +170,32 @@ The entropy appears here in its ordinary meaning, the logarithmic number of choi
   Apply #xr("product-transfer") and #xr("hom-transfer") to the given modular plane on this finite set. As $sigma(Phi)=1$, we obtain
   $ (4c+32M)L<=rho c Phi(A;u)+cal(B)(rho). $
   The terms $32M L$ cancel exactly. After division by $c$ the only movement error left is $C_0 L slash m$. Now let $m$ tend to infinity, keeping $q,A,E,B,rho$ fixed. This proves
-  $ 4rho L<=rho Phi(A;u)+4 Hb(rho), $
+  $ 4rho L<=rho Phi(A;u)+2 sqrt(2) Hb(rho), $
   as claimed.
 ]
 
 #memo([Order of the limits])[
   The fine mesh depends on the requested accuracy. The repetitions inside each block depend on that mesh and the allowed number of terms. Both are fixed while the power tends to infinity. The common choice in #xr("selector") is then amortized for a fixed outer square. Only after transfer do we refine the coarse mesh. In particular the growing number of auxiliary sites has left no coefficient multiplying the final entropy term.
 ]
+
+== A numerical consequence for the four sides <sec-four-sides>
+
+#cor([An exponential lower bound],key:"quant-cycle")[
+  Assume a modular plane exists. Use the side terms of #xr("sec-four-cycle") and set $q=2^N$ with $N>=1$. If $J$ terms give $X_N slash 2$ modulo one with entrywise error at most $q^(-6)$, then
+  $ J>=frac(1,44 exp(1)) q^(sqrt(2)-1). $
+  The same bound holds with target $2^(-6N) X_N$ and error $2^(-12N)$.
+]
+
+#proof[
+  The latter comparison reduces to the first by multiplying by $2^(6N-1)$. Each coefficient that becomes integral can be discarded modulo one. The others are still allowed dyadic coefficients.
+
+  In the first comparison, suppose $J<=q$ since otherwise there is nothing to prove. A single side term has absolute entries at most $q^2$. Indeed its two horizontal and two vertical letters have $2^(2p) 2^(2(N-p))=q^2$ joint choices. The sum $D$ is therefore bounded by $q^3$. Rotate the labeling to place the four sites in cyclic order at $u$, matching the crossed pairs. Each side has length $sqrt(2)$ and the total cost of any side product is $2 sqrt(2)log q$. The coefficient for a common label is $2 sqrt(2)$ by #xr("half-perimeter"). As $D$ cannot vanish, #xr("spectral-subset") and #xr("power-cross") give
+  $ 4 log q-2 sqrt(2)(1+log 44)
+    <=Phi(D)<=2 sqrt(2)(log q+log J). $
+  Rearranging proves the assertion.
+]
+
+Thus every $delta<sqrt(2)-1$ with $delta>0$ works eventually in #xr("four-cycle") with $C=6$, under the plane existence input. This does not give a proof of existence, since we used the full plane to evaluate the final bound.
 
 #source[Project 11, #raw("P/M20778.w296995"), gives the bound $(4-epsilon)log q$ for sufficiently large $q$ at fixed $K,epsilon$. See also Rodgers, #link("https://doi.org/10.5281/zenodo.25220760")[_An arithmetic system of measured subspaces_], Proposition 4.6. The proof here keeps the entropy of the selected subset and uses #xr("product-transfer") to remove the cost of the number of placements at fixed $q$. The bound with variable $K$ and the integral-modulus formulation are deductions in this text.]
 

@@ -86,6 +86,7 @@
 #include "kernel.typ"
 #include "tangent.typ"
 #include "plane.typ"
+#include "perimeter.typ"
 #include "markers.typ"
 #include "transfer.typ"
 #include "precision.typ"
