@@ -9,6 +9,8 @@ The [comparison at all primes](src/compatibility.typ) starts from an arithmetic 
 
 The [bundles on the projective line](src/bundles.typ) turn filtrations into orders of poles and zeros. The [slope distribution](src/splitting.typ) and [extensions over the marks](src/saturation.typ) have a [variational characterization](src/variational.typ) using jets and the degree of a moving subspace. A [construction over the function field](src/systems.typ) leads to [real-weighted data](src/optimum.typ). In the [three-point example](src/parabolic.typ) one can see precisely how passing to the perfect line changes the slopes. The [logarithmic second fundamental form](src/horizontal.typ) controls variation. A [bound for all derivatives](src/crossing.typ) leads to an [exact formula for inserting new points](src/insertion.typ).
 
+How does this line behave over the integers? The [discrepancy of a linear map](src/discrepancy.typ) separates finite indices from the real cost of [Laurent evaluation](src/laurent.typ). The [extra sections modulo a prime](src/sectionheight.typ) count the increase in the second moment of the slopes. A [three-line example](src/marked.typ) shows why reduction at a mark needs a separate argument. [Evaluation in all twists](src/evaluation.typ) relates the height of the output filtration to the second moment.
+
 The PDF has a linked table of contents, cross-references and exercises. Click a page number to return to the contents. A background in graduate algebra and schemes is useful.
 
 ## Status and sources
