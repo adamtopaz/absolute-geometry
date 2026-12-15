@@ -6,8 +6,9 @@
   ("ch-experiments","V","The geometry of information"),
   ("ch-volumes","VI","Arithmetic degrees and reduction"),
   ("ch-calculus","VII","Heights of linear subspaces"),
-  ("ch-variation","VIII","Diophantine inequalities"),
-  ("ch-weil","IX","Prime sums and the critical line"),
+  ("ch-bundles","VIII","Bundles on the projective line"),
+  ("ch-variation","IX","Diophantine inequalities"),
+  ("ch-weil","X","Prime sums and the critical line"),
 )
 #let chapname(h)=if h.has("label") {str(h.label)} else {""}
 #let marker(h)=partition.find(p=>p.first()==chapname(h))
