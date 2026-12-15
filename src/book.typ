@@ -38,6 +38,7 @@
 #include "dilation.typ"
 #include "indices.typ"
 #include "ordered.typ"
+#include "reduction.typ"
 #include "variation.typ"
 #include "counting.typ"
 #include "determinant.typ"
