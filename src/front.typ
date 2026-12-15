@@ -164,22 +164,38 @@ This is a working edition. The comparison with the arithmetic archive is a mathe
   #v(1pt)
   #body
 ]
-#route([The geometric route])[
-  Start with #xr("ch-choices") and #xr("ch-charts"). The key test is whether ordinary relative fiber products survive while the terminal object changes. #xr("ch-square") and #xr("ch-cycles") compute opens, morphisms, intersections and local zeta factors.
+#route([The absolute product])[
+  Begin with #xr("ch-choices") and #xr("ch-charts"). The key test is whether ordinary relative fiber products survive while the terminal object changes. #xr("ch-square") and #xr("ch-cycles") compute opens, morphisms, intersections and local zeta factors.
 ]
-#route([The information-theoretic route])[
-  Read #xr("sec-markov") and the substitution law, then #xr("sec-monoid-ring") and #xr("sec-universal"). The calculation over the integers in #xr("ch-rules") leads to the rigidity problem in #xr("ch-fisher"). The passage from positive to signed choices is justified in #xr("sec-complete-positive").
+#route([Entropy and the places])[
+  Read #xr("sec-markov") and the substitution law, then #xr("sec-monoid-ring") and #xr("sec-universal"). The calculation over the integers in #xr("ch-rules") leads to rigidity in #xr("ch-fisher"). Follow #xr("ch-different") through #xr("ch-arcs") for the two kinds of places. In #xr("ch-finite") through #xr("ch-jets") we pass from entropy modulo $p$ to congruences of arbitrary depth.
 ]
-#route([The local and Diophantine route])[
-  Use #xr("ch-different") through #xr("ch-arcs") for the two kinds of places. #xr("ch-finite"), #xr("ch-witt") and #xr("ch-jets") explain the passage from an entropy modulo $p$ to congruences of arbitrary depth. #xr("ch-binary") and #xr("ch-heights") return to the projective line. #xr("ch-differential") proves the geometric abc inequality. #xr("ch-kodaira") constructs the Frobenius obstruction class, its Kodaira–Spencer map and a trace formula for the Legendre family. #xr("ch-variation") through #xr("ch-abc") recover the Wronskian degree on arithmetic jets and deduce rational abc from #xr("global-vanishing").
+#route([From a question to a subspace])[
+  #xr("ch-experiments") and #xr("ch-paths") turn entropy into distances on chains. #xr("ch-rank") through #xr("ch-independent") construct linear subspaces and the field of constants from numerical ranks. #xr("ch-filtration") through #xr("ch-extensions") develop the metric geometry of their filtrations.
 ]
-#route([The linear route])[
-  #xr("ch-experiments") and #xr("ch-paths") turn entropy into distances on chains. #xr("ch-rank") through #xr("ch-independent") construct the subspaces and the field of constants from numerical ranks. #xr("ch-filtration") through #xr("ch-extensions") develop their metric geometry. Use #xr("ch-volumes") through #xr("ch-reduction") for degrees, integral models and recovery from reductions. #xr("ch-rays") and #xr("ch-contact") compute the first two terms of the separation of local rays. #xr("ch-inverse") through #xr("ch-compatibility") construct a common system with signed observations and residue fields. #xr("ch-central") returns to ordinary probability and conditioning. #xr("ch-calculus") through #xr("ch-additive") construct the global height of a rational subspace.
-]
-#route([The analytic route])[
-  Compare the proof for curves in #xr("ch-weil") with the Galois intersection calculation of #xr("ch-cycles") and the precise inequality in #xr("finite-zeta"). The remainder of #xr("ch-critical") explains the analytic argument, including the role of possible real zeros.
+#route([Local and global degrees])[
+  Read #xr("ch-volumes") through #xr("ch-reduction") for degrees, integral models and recovery from reductions. #xr("ch-rays") and #xr("ch-contact") compute the first two terms of the separation of local rays. #xr("ch-inverse") through #xr("ch-compatibility") construct a common system of signed observations and residue fields. After a return to probability in #xr("ch-central"), follow #xr("ch-calculus") through #xr("ch-coordinates") to the global height of a rational subspace.
 ]
 #route([Conventions and references])[
-  Rings are commutative with identity. Logarithms are natural unless a base is specified. A cost may take values in a module, and its positivity is a separate hypothesis. Chapter and result references are links. Each printed page number returns to the contents. The source guides use file names relative to the indicated project in the #link("https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html")[arithmetic archive].
+  Rings are commutative with identity. Logarithms are natural unless otherwise specified. Chapter and result references are links. Each printed page number returns to the contents. Source guides use file names relative to the indicated project in the #link("https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html")[arithmetic archive].
+]
+#pagebreak()
+#frontchapter[Hypotheses and deductions] <dependencies>
+#v(10pt)
+#intro[The book contains several routes from geometry to arithmetic. It is useful to know where these routes meet and which global estimates are needed to complete the arguments.]
+#route([What the product gives])[
+  The intersection of a power correspondence with the diagonal gives the scheme in #xr("fixed"). Over a finite Galois extension, intersection with the graphs of automorphisms recovers the Frobenius weights in #xr("prime-weights"). The size of a weighted sum of these intersections over varying primes is a further problem.
+]
+#route([What the linear theory assumes])[
+  We impose the simultaneous bound of #xr("arith-rank") on the degrees at all finite primes. The existence of such a rank on fair bits with the specified Gaussian laws is an input. From this hypothesis #xr("comparison-data") constructs the comparison across characteristics. #xr("global-height") gives an additive height, and #xr("height-sum") compares it with integral intersection indices.
+]
+#route([Variation and abc])[
+  Start with the two divisors in #xr("ch-binary") and #xr("ch-heights"). Compare the Wronskian of #xr("wronskian-abc") with the sections on Witt jets in #xr("ch-variation") and their limiting degree in #xr("limit-degree"). #xr("ch-elimination") and #xr("ch-interpolation") control local operations. To conclude that the resulting sections vanish at arithmetic points we invoke #xr("global-vanishing"). The deduction from this input leads to #xr("abc-log") and #xr("entropy-abc").
+]
+#route([Positivity and the critical line])[
+  In #xr("ch-weil") a sign on a space of correspondences gives the square-root error for curves. Over the integers we invoke the finite estimate #xr("finite-zeta"). #xr("ch-critical") proves #xr("erh") from this estimate, including the exclusion of possible real zeros.
+]
+#route([The remaining comparison])[
+  The global vanishing and finite prime estimates are quoted separately from the archive. Deriving both within the geometry of the preceding chapters is the central problem of the comparison.
 ]
 #counter(heading).update(0)
